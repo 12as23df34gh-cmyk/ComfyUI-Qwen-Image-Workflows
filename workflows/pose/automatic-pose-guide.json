@@ -1,0 +1,3763 @@
+{
+  "id": "4429dbb8-14a4-434f-92fc-2047796160bf",
+  "revision": 0,
+  "last_node_id": 520,
+  "last_link_id": 937,
+  "nodes": [
+    {
+      "id": 470,
+      "type": "LoadImage",
+      "pos": [
+        64,
+        110
+      ],
+      "size": [
+        322,
+        304
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "изображение",
+          "name": "image",
+          "type": "COMBO",
+          "widget": {
+            "name": "image"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "выберите файл для загрузки",
+          "name": "upload",
+          "type": "IMAGEUPLOAD",
+          "widget": {
+            "name": "upload"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "ИЗОБРАЖЕНИЕ",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            704
+          ]
+        },
+        {
+          "localized_name": "МАСКА",
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "title": "Фото персонажа",
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 508,
+      "type": "LoadImage",
+      "pos": [
+        64,
+        448
+      ],
+      "size": [
+        322,
+        304
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "изображение",
+          "name": "image",
+          "type": "COMBO",
+          "widget": {
+            "name": "image"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "выберите файл для загрузки",
+          "name": "upload",
+          "type": "IMAGEUPLOAD",
+          "widget": {
+            "name": "upload"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "ИЗОБРАЖЕНИЕ",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            909,
+            910,
+            933
+          ]
+        },
+        {
+          "localized_name": "МАСКА",
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "title": "Рисунок нужной позы",
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 502,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        454,
+        110
+      ],
+      "size": [
+        650,
+        350
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "значение",
+          "name": "value",
+          "type": "STRING",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "СТРОКА",
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            729
+          ]
+        }
+      ],
+      "title": "Основной промпт",
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "Redraw the character from <image1> in the target body pose below. Apply the target stance and relocate both arms and legs, with the clothing following their new positions. Keep the original camera viewpoint and keep the character's face and gaze in view as in <image1>. Preserve the same facial features, expression, hair, outfit, body proportions, colors, linework, and visual style. Draw one complete character."
+      ],
+      "widgets_values_named": {
+        "value": "Redraw the character from <image1> in the target body pose below. Apply the target stance and relocate both arms and legs, with the clothing following their new positions. Keep the original camera viewpoint and keep the character's face and gaze in view as in <image1>. Preserve the same facial features, expression, hair, outfit, body proportions, colors, linework, and visual style. Draw one complete character."
+      },
+      "color": "#244257",
+      "bgcolor": "#203443"
+    },
+    {
+      "id": 504,
+      "type": "PrimitiveInt",
+      "pos": [
+        454,
+        510
+      ],
+      "size": [
+        319,
+        92
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "значение",
+          "name": "value",
+          "type": "INT",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "ЦЕЛОЕ",
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            904
+          ]
+        }
+      ],
+      "title": "Детализация",
+      "properties": {
+        "Node name for S&R": "PrimitiveInt"
+      },
+      "widgets_values": [
+        512,
+        "fixed"
+      ],
+      "widgets_values_named": {
+        "value": 512,
+        "control_after_generate": "fixed"
+      }
+    },
+    {
+      "id": 459,
+      "type": "48024bd1-ae0c-4867-a0d9-bab58125e0d1",
+      "pos": [
+        454,
+        634
+      ],
+      "size": [
+        650,
+        710
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "resolution",
+          "type": "INT",
+          "widget": {
+            "name": "resolution"
+          },
+          "link": 904
+        },
+        {
+          "label": "positive_prompt",
+          "localized_name": "prompt",
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": 729
+        },
+        {
+          "label": "describe_pose",
+          "name": "switch_1",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "switch_1"
+          },
+          "link": 937
+        },
+        {
+          "name": "thinking",
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "thinking"
+          },
+          "link": null
+        },
+        {
+          "name": "max_length",
+          "type": "INT",
+          "widget": {
+            "name": "max_length"
+          },
+          "link": null
+        },
+        {
+          "name": "cfg",
+          "type": "FLOAT",
+          "widget": {
+            "name": "cfg"
+          },
+          "link": null
+        },
+        {
+          "label": "steps",
+          "name": "steps",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": null
+        },
+        {
+          "label": "custom_size",
+          "name": "switch",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "switch"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "width",
+          "name": "width",
+          "type": "INT",
+          "link": null
+        },
+        {
+          "localized_name": "height",
+          "name": "height",
+          "type": "INT",
+          "link": null
+        },
+        {
+          "label": "sampler",
+          "name": "scheduler",
+          "type": "COMBO",
+          "widget": {
+            "name": "scheduler"
+          },
+          "link": null
+        },
+        {
+          "label": "scheduler",
+          "name": "scheduler_1",
+          "type": "COMBO",
+          "widget": {
+            "name": "scheduler_1"
+          },
+          "link": null
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        },
+        {
+          "name": "unet_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "unet_name"
+          },
+          "link": null
+        },
+        {
+          "name": "clip_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "clip_name"
+          },
+          "link": null
+        },
+        {
+          "name": "vae_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name"
+          },
+          "link": null
+        },
+        {
+          "label": "cache_device",
+          "name": "device",
+          "type": "COMBO",
+          "widget": {
+            "name": "device"
+          },
+          "link": null
+        },
+        {
+          "label": "dtype",
+          "name": "dtype",
+          "type": "COMBO",
+          "widget": {
+            "name": "dtype"
+          },
+          "link": null
+        },
+        {
+          "label": "PE_model",
+          "name": "clip_name_1",
+          "type": "COMBO",
+          "widget": {
+            "name": "clip_name_1"
+          },
+          "link": null
+        },
+        {
+          "label": "image_1",
+          "name": "images.image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 909
+        },
+        {
+          "label": "image_2",
+          "name": "images.image_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 704
+        },
+        {
+          "label": "image_3",
+          "name": "images.image_3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "image_4",
+          "name": "images.image_4",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "image_5",
+          "name": "images.image_5_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "image_6",
+          "name": "images.image_6",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "image_7",
+          "name": "images.image_7",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "image_8",
+          "name": "images.image_8",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "image_9",
+          "name": "images.image_9",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "image_10",
+          "name": "images.image_10",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "скелет позы",
+          "name": "control_pose",
+          "type": "IMAGE",
+          "link": 914
+        },
+        {
+          "label": "сила позы",
+          "name": "control_strength",
+          "type": "FLOAT",
+          "widget": {
+            "name": "control_strength"
+          },
+          "link": 935
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "IMAGE",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            905
+          ]
+        }
+      ],
+      "title": "Qwen Image 2.1 · настройки",
+      "properties": {
+        "previewExposures": []
+      },
+      "widgets_values": [
+        512,
+        "Redraw the character from <image1> in the target body pose below. Apply the target stance and relocate both arms and legs, with the clothing following their new positions. Keep the original camera viewpoint and keep the character's face and gaze in view as in <image1>. Preserve the same facial features, expression, hair, outfit, body proportions, colors, linework, and visual style. Draw one complete character.",
+        true,
+        false,
+        96,
+        2,
+        18,
+        true,
+        "euler",
+        "simple",
+        51707934133505,
+        "qwen_image_2.1_int8_convrot.safetensors",
+        "qwen3vl_8b_int8_convrot.safetensors",
+        "qwen_image_2.1_vae_bf16.safetensors",
+        "auto",
+        "default",
+        "qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors",
+        0.85
+      ],
+      "widgets_values_named": {
+        "resolution": 512,
+        "prompt": "Redraw the character from <image1> in the target body pose below. Apply the target stance and relocate both arms and legs, with the clothing following their new positions. Keep the original camera viewpoint and keep the character's face and gaze in view as in <image1>. Preserve the same facial features, expression, hair, outfit, body proportions, colors, linework, and visual style. Draw one complete character.",
+        "switch_1": true,
+        "thinking": false,
+        "max_length": 96,
+        "cfg": 2,
+        "steps": 18,
+        "switch": true,
+        "scheduler": "euler",
+        "scheduler_1": "simple",
+        "seed": 51707934133505,
+        "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+        "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+        "vae_name": "qwen_image_2.1_vae_bf16.safetensors",
+        "device": "auto",
+        "dtype": "default",
+        "clip_name_1": "qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors",
+        "control_strength": 0.85
+      }
+    },
+    {
+      "id": 461,
+      "type": "SaveImageAdvanced",
+      "pos": [
+        1174,
+        110
+      ],
+      "size": [
+        464,
+        560
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "showAdvanced": false,
+      "inputs": [
+        {
+          "localized_name": "изображения",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 905
+        },
+        {
+          "localized_name": "префикс_имени_файла",
+          "name": "filename_prefix",
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "формат",
+          "name": "format",
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "format"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "глубина_цвета",
+          "name": "format.bit_depth",
+          "type": "COMBO",
+          "widget": {
+            "name": "format.bit_depth"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "цветовое_пространство_входа",
+          "name": "format.input_color_space",
+          "type": "COMBO",
+          "widget": {
+            "name": "format.input_color_space"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "channels",
+          "name": "format.channels",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "format.channels"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "изображения",
+          "name": "images",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "title": "Результат · PNG",
+      "properties": {},
+      "widgets_values": [
+        "Qwen_2.1_Pose_ControlNet",
+        "png",
+        "8-bit",
+        "sRGB",
+        "auto"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "Qwen_2.1_Pose_ControlNet",
+        "format": "png",
+        "format.bit_depth": "8-bit",
+        "format.input_color_space": "sRGB",
+        "format.channels": "auto"
+      }
+    },
+    {
+      "id": 510,
+      "type": "DWPreprocessor",
+      "pos": [
+        858,
+        1424
+      ],
+      "size": [
+        375,
+        250
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "image",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 910
+        },
+        {
+          "localized_name": "detect_hand",
+          "name": "detect_hand",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "detect_hand"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "detect_body",
+          "name": "detect_body",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "detect_body"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "detect_face",
+          "name": "detect_face",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "detect_face"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "resolution",
+          "name": "resolution",
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "resolution"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "bbox_detector",
+          "name": "bbox_detector",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "bbox_detector"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "pose_estimator",
+          "name": "pose_estimator",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "pose_estimator"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "scale_stick_for_xinsr_cn",
+          "name": "scale_stick_for_xinsr_cn",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "scale_stick_for_xinsr_cn"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "ИЗОБРАЖЕНИЕ",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            911
+          ]
+        },
+        {
+          "localized_name": "POSE_KEYPOINT",
+          "name": "POSE_KEYPOINT",
+          "type": "POSE_KEYPOINT",
+          "links": [
+            934
+          ]
+        }
+      ],
+      "title": "Автоопределение позы",
+      "properties": {
+        "Node name for S&R": "DWPreprocessor"
+      },
+      "widgets_values": [
+        "enable",
+        "enable",
+        "disable",
+        512,
+        "None",
+        "dw-ll_ucoco_384.onnx",
+        "disable"
+      ],
+      "widgets_values_named": {
+        "detect_hand": "enable",
+        "detect_body": "enable",
+        "detect_face": "disable",
+        "resolution": 512,
+        "bbox_detector": "None",
+        "pose_estimator": "dw-ll_ucoco_384.onnx",
+        "scale_stick_for_xinsr_cn": "disable"
+      }
+    },
+    {
+      "id": 511,
+      "type": "OpenPoseStudio",
+      "pos": [
+        1262,
+        1424
+      ],
+      "size": [
+        375,
+        245
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "pose_keypoint",
+          "name": "pose_keypoint",
+          "shape": 7,
+          "type": "POSE_KEYPOINT",
+          "link": null
+        },
+        {
+          "localized_name": "areas",
+          "name": "areas",
+          "shape": 7,
+          "type": "CONDITIONING_AREAS",
+          "link": null
+        },
+        {
+          "localized_name": "Pose JSON",
+          "name": "pose_json",
+          "type": "STRING",
+          "widget": {
+            "name": "pose_json"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "рендер тела",
+          "name": "render_body",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "render_body"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "рендер рук",
+          "name": "render_hand",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "render_hand"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "рендер лица",
+          "name": "render_face",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "render_face"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "ИЗОБРАЖЕНИЕ",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            912
+          ]
+        },
+        {
+          "localized_name": "JSON",
+          "name": "JSON",
+          "type": "STRING",
+          "links": []
+        },
+        {
+          "localized_name": "KPS",
+          "name": "KPS",
+          "type": "POSE_KEYPOINT",
+          "links": []
+        }
+      ],
+      "title": "Редактор скелета и кистей",
+      "properties": {
+        "Node name for S&R": "OpenPoseStudio",
+        "savedPose": "[{\"people\":[{\"pose_keypoints_2d\":[150.0,83.46354166666663,1.0,149.67447916666666,114.38802083333331,1.0,126.5625,114.0625,1.0,92.05729166666663,85.41666666666663,1.0,62.109375,52.864583333333314,1.0,172.78645833333331,114.71354166666663,1.0,209.89583333333337,82.8125,1.0,236.58854166666669,53.515625,1.0,131.11979166666663,201.953125,1.0,127.21354166666663,274.21875,1.0,118.75,348.4375,1.0,169.53125,202.60416666666669,1.0,172.78645833333331,274.21875,1.0,180.59895833333337,349.08854166666674,1.0,144.140625,78.25520833333337,1.0,155.859375,77.60416666666663,1.0,136.328125,85.41666666666663,1.0,163.671875,84.765625,1.0],\"face_keypoints_2d\":null,\"hand_left_keypoints_2d\":[237.890625,51.5625,1.0,236.58854166666669,43.75,1.0,233.33333333333331,37.239583333333314,1.0,232.03125,31.380208333333314,1.0,229.42708333333331,25.520833333333314,1.0,243.75,32.682291666666686,1.0,245.703125,27.473958333333314,1.0,247.65625,24.21875,1.0,249.609375,19.661458333333314,1.0,248.30729166666669,35.286458333333314,1.0,250.91145833333331,30.078125,1.0,253.515625,26.171875,1.0,256.1197916666667,22.265625,1.0,250.91145833333331,38.541666666666686,1.0,254.16666666666669,33.984375,1.0,257.421875,30.729166666666686,1.0,259.375,28.125,1.0,253.515625,43.098958333333314,1.0,256.7708333333333,40.494791666666686,1.0,259.375,38.541666666666686,1.0,261.9791666666667,37.239583333333314,1.0],\"hand_right_keypoints_2d\":[60.15625,49.609375,1.0,63.411458333333314,41.796875,1.0,65.36458333333334,35.286458333333314,1.0,67.31770833333331,30.729166666666686,1.0,69.27083333333331,26.171875,1.0,54.947916666666686,31.380208333333314,1.0,52.34375,26.822916666666686,1.0,50.390625,24.21875,1.0,49.088541666666686,20.963541666666686,1.0,50.390625,33.984375,1.0,47.786458333333314,29.427083333333314,1.0,45.182291666666686,26.171875,1.0,43.229166666666686,23.567708333333314,1.0,47.135416666666686,37.890625,1.0,43.880208333333314,33.984375,1.0,41.927083333333314,31.380208333333314,1.0,40.625,28.776041666666686,1.0,44.53125,42.447916666666686,1.0,41.276041666666686,41.145833333333314,1.0,39.322916666666686,39.192708333333314,1.0,37.369791666666686,37.890625,1.0]}],\"canvas_height\":400,\"canvas_width\":300}]"
+      },
+      "widgets_values": [
+        "[{\"people\":[{\"pose_keypoints_2d\":[150.0,83.46354166666663,1.0,149.67447916666666,114.38802083333331,1.0,126.5625,114.0625,1.0,92.05729166666663,85.41666666666663,1.0,62.109375,52.864583333333314,1.0,172.78645833333331,114.71354166666663,1.0,209.89583333333337,82.8125,1.0,236.58854166666669,53.515625,1.0,131.11979166666663,201.953125,1.0,127.21354166666663,274.21875,1.0,118.75,348.4375,1.0,169.53125,202.60416666666669,1.0,172.78645833333331,274.21875,1.0,180.59895833333337,349.08854166666674,1.0,144.140625,78.25520833333337,1.0,155.859375,77.60416666666663,1.0,136.328125,85.41666666666663,1.0,163.671875,84.765625,1.0],\"face_keypoints_2d\":null,\"hand_left_keypoints_2d\":[237.890625,51.5625,1.0,236.58854166666669,43.75,1.0,233.33333333333331,37.239583333333314,1.0,232.03125,31.380208333333314,1.0,229.42708333333331,25.520833333333314,1.0,243.75,32.682291666666686,1.0,245.703125,27.473958333333314,1.0,247.65625,24.21875,1.0,249.609375,19.661458333333314,1.0,248.30729166666669,35.286458333333314,1.0,250.91145833333331,30.078125,1.0,253.515625,26.171875,1.0,256.1197916666667,22.265625,1.0,250.91145833333331,38.541666666666686,1.0,254.16666666666669,33.984375,1.0,257.421875,30.729166666666686,1.0,259.375,28.125,1.0,253.515625,43.098958333333314,1.0,256.7708333333333,40.494791666666686,1.0,259.375,38.541666666666686,1.0,261.9791666666667,37.239583333333314,1.0],\"hand_right_keypoints_2d\":[60.15625,49.609375,1.0,63.411458333333314,41.796875,1.0,65.36458333333334,35.286458333333314,1.0,67.31770833333331,30.729166666666686,1.0,69.27083333333331,26.171875,1.0,54.947916666666686,31.380208333333314,1.0,52.34375,26.822916666666686,1.0,50.390625,24.21875,1.0,49.088541666666686,20.963541666666686,1.0,50.390625,33.984375,1.0,47.786458333333314,29.427083333333314,1.0,45.182291666666686,26.171875,1.0,43.229166666666686,23.567708333333314,1.0,47.135416666666686,37.890625,1.0,43.880208333333314,33.984375,1.0,41.927083333333314,31.380208333333314,1.0,40.625,28.776041666666686,1.0,44.53125,42.447916666666686,1.0,41.276041666666686,41.145833333333314,1.0,39.322916666666686,39.192708333333314,1.0,37.369791666666686,37.890625,1.0]}],\"canvas_height\":400,\"canvas_width\":300}]",
+        true,
+        true,
+        false,
+        ""
+      ],
+      "widgets_values_named": {
+        "pose_json": "[{\"people\":[{\"pose_keypoints_2d\":[150.0,83.46354166666663,1.0,149.67447916666666,114.38802083333331,1.0,126.5625,114.0625,1.0,92.05729166666663,85.41666666666663,1.0,62.109375,52.864583333333314,1.0,172.78645833333331,114.71354166666663,1.0,209.89583333333337,82.8125,1.0,236.58854166666669,53.515625,1.0,131.11979166666663,201.953125,1.0,127.21354166666663,274.21875,1.0,118.75,348.4375,1.0,169.53125,202.60416666666669,1.0,172.78645833333331,274.21875,1.0,180.59895833333337,349.08854166666674,1.0,144.140625,78.25520833333337,1.0,155.859375,77.60416666666663,1.0,136.328125,85.41666666666663,1.0,163.671875,84.765625,1.0],\"face_keypoints_2d\":null,\"hand_left_keypoints_2d\":[237.890625,51.5625,1.0,236.58854166666669,43.75,1.0,233.33333333333331,37.239583333333314,1.0,232.03125,31.380208333333314,1.0,229.42708333333331,25.520833333333314,1.0,243.75,32.682291666666686,1.0,245.703125,27.473958333333314,1.0,247.65625,24.21875,1.0,249.609375,19.661458333333314,1.0,248.30729166666669,35.286458333333314,1.0,250.91145833333331,30.078125,1.0,253.515625,26.171875,1.0,256.1197916666667,22.265625,1.0,250.91145833333331,38.541666666666686,1.0,254.16666666666669,33.984375,1.0,257.421875,30.729166666666686,1.0,259.375,28.125,1.0,253.515625,43.098958333333314,1.0,256.7708333333333,40.494791666666686,1.0,259.375,38.541666666666686,1.0,261.9791666666667,37.239583333333314,1.0],\"hand_right_keypoints_2d\":[60.15625,49.609375,1.0,63.411458333333314,41.796875,1.0,65.36458333333334,35.286458333333314,1.0,67.31770833333331,30.729166666666686,1.0,69.27083333333331,26.171875,1.0,54.947916666666686,31.380208333333314,1.0,52.34375,26.822916666666686,1.0,50.390625,24.21875,1.0,49.088541666666686,20.963541666666686,1.0,50.390625,33.984375,1.0,47.786458333333314,29.427083333333314,1.0,45.182291666666686,26.171875,1.0,43.229166666666686,23.567708333333314,1.0,47.135416666666686,37.890625,1.0,43.880208333333314,33.984375,1.0,41.927083333333314,31.380208333333314,1.0,40.625,28.776041666666686,1.0,44.53125,42.447916666666686,1.0,41.276041666666686,41.145833333333314,1.0,39.322916666666686,39.192708333333314,1.0,37.369791666666686,37.890625,1.0]}],\"canvas_height\":400,\"canvas_width\":300}]",
+        "render_body": true,
+        "render_hand": true,
+        "render_face": false,
+        "preview": ""
+      }
+    },
+    {
+      "id": 512,
+      "type": "PoseGuideSelector",
+      "pos": [
+        454,
+        1424
+      ],
+      "size": [
+        375,
+        165
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "рисунок",
+          "localized_name": "sketch",
+          "name": "sketch",
+          "type": "IMAGE",
+          "link": 933
+        },
+        {
+          "label": "автоскелет",
+          "localized_name": "skeleton",
+          "name": "skeleton",
+          "type": "IMAGE",
+          "link": 911
+        },
+        {
+          "label": "суставы",
+          "localized_name": "keypoints",
+          "name": "keypoints",
+          "type": "POSE_KEYPOINT",
+          "link": 934
+        },
+        {
+          "label": "ручной скелет",
+          "localized_name": "manual_pose",
+          "name": "manual_pose",
+          "type": "IMAGE",
+          "link": 912
+        },
+        {
+          "label": "сила",
+          "localized_name": "strength",
+          "name": "strength",
+          "type": "FLOAT",
+          "widget": {
+            "name": "strength"
+          },
+          "link": 915
+        },
+        {
+          "label": "ручная поза",
+          "localized_name": "manual",
+          "name": "manual",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "manual"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "подсказка",
+          "localized_name": "guide",
+          "name": "guide",
+          "type": "IMAGE",
+          "links": [
+            913,
+            914
+          ]
+        },
+        {
+          "label": "сила",
+          "localized_name": "effective strength",
+          "name": "effective strength",
+          "type": "FLOAT",
+          "links": [
+            935
+          ]
+        },
+        {
+          "label": "режим",
+          "localized_name": "selected guide",
+          "name": "selected guide",
+          "type": "STRING",
+          "links": [
+            936
+          ]
+        },
+        {
+          "label": "описать позу",
+          "localized_name": "describe pose",
+          "name": "describe pose",
+          "type": "BOOLEAN",
+          "links": [
+            937
+          ]
+        }
+      ],
+      "title": "Автовыбор подсказки позы",
+      "properties": {
+        "Node name for S&R": "PoseGuideSelector"
+      },
+      "widgets_values": [
+        0.8,
+        false
+      ],
+      "widgets_values_named": {
+        "strength": 0.8,
+        "manual": false
+      }
+    },
+    {
+      "id": 513,
+      "type": "PreviewImage",
+      "pos": [
+        1174,
+        715
+      ],
+      "size": [
+        464,
+        470
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "изображения",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 913
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "изображения",
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "Подсказка для ControlNet",
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      }
+    },
+    {
+      "id": 514,
+      "type": "PrimitiveFloat",
+      "pos": [
+        785,
+        510
+      ],
+      "size": [
+        319,
+        92
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "значение",
+          "name": "value",
+          "type": "FLOAT",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "ПЛАВАЮЩИЙ",
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": [
+            915
+          ]
+        }
+      ],
+      "title": "Сила привязки к позе",
+      "properties": {
+        "Node name for S&R": "PrimitiveFloat"
+      },
+      "widgets_values": [
+        0.85
+      ],
+      "widgets_values_named": {
+        "value": 0.85
+      }
+    },
+    {
+      "id": 520,
+      "type": "PreviewAny",
+      "pos": [
+        1174,
+        1223
+      ],
+      "size": [
+        464,
+        115
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "источник",
+          "name": "source",
+          "type": "*",
+          "link": 936
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "СТРОКА",
+          "name": "STRING",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "title": "Выбранная подсказка",
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": [],
+      "widgets_values_named": {}
+    }
+  ],
+  "links": [
+    [
+      729,
+      502,
+      0,
+      459,
+      1,
+      "STRING"
+    ],
+    [
+      904,
+      504,
+      0,
+      459,
+      0,
+      "INT"
+    ],
+    [
+      910,
+      508,
+      0,
+      510,
+      0,
+      "IMAGE"
+    ],
+    [
+      911,
+      510,
+      0,
+      512,
+      1,
+      "IMAGE"
+    ],
+    [
+      912,
+      511,
+      0,
+      512,
+      3,
+      "IMAGE"
+    ],
+    [
+      913,
+      512,
+      0,
+      513,
+      0,
+      "IMAGE"
+    ],
+    [
+      915,
+      514,
+      0,
+      512,
+      4,
+      "FLOAT"
+    ],
+    [
+      933,
+      508,
+      0,
+      512,
+      0,
+      "IMAGE"
+    ],
+    [
+      934,
+      510,
+      1,
+      512,
+      2,
+      "POSE_KEYPOINT"
+    ],
+    [
+      936,
+      512,
+      2,
+      520,
+      0,
+      "STRING"
+    ],
+    [
+      937,
+      512,
+      3,
+      459,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      905,
+      459,
+      0,
+      461,
+      0,
+      "IMAGE"
+    ],
+    [
+      909,
+      508,
+      0,
+      459,
+      19,
+      "IMAGE"
+    ],
+    [
+      704,
+      470,
+      0,
+      459,
+      20,
+      "IMAGE"
+    ],
+    [
+      914,
+      512,
+      0,
+      459,
+      29,
+      "IMAGE"
+    ],
+    [
+      935,
+      512,
+      1,
+      459,
+      30,
+      "FLOAT"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "1. Вход",
+      "bounding": [
+        40,
+        48,
+        370,
+        796
+      ],
+      "color": "#3d647c",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "2. Промпт и обработка",
+      "bounding": [
+        430,
+        48,
+        1234,
+        1672
+      ],
+      "color": "#405f72",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "definitions": {
+    "subgraphs": [
+      {
+        "id": "48024bd1-ae0c-4867-a0d9-bab58125e0d1",
+        "version": 1,
+        "state": {
+          "lastGroupId": 38,
+          "lastNodeId": 520,
+          "lastLinkId": 937,
+          "lastRerouteId": 9
+        },
+        "revision": 0,
+        "config": {},
+        "name": "Qwen Image 2.1 Pose ControlNet",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            -720,
+            630,
+            143.044921875,
+            648
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            1960,
+            640,
+            128,
+            68
+          ]
+        },
+        "inputs": [
+          {
+            "id": "1f3911c3-71b5-45b7-9a0e-4ac7285069dc",
+            "name": "resolution",
+            "type": "INT",
+            "linkIds": [
+              725,
+              927
+            ],
+            "pos": [
+              -600.955078125,
+              654
+            ]
+          },
+          {
+            "id": "6a73de3b-f4cd-43a4-9076-76648c6902f0",
+            "name": "prompt",
+            "type": "STRING",
+            "linkIds": [
+              739,
+              918
+            ],
+            "localized_name": "prompt",
+            "label": "positive_prompt",
+            "pos": [
+              -600.955078125,
+              674
+            ]
+          },
+          {
+            "id": "57887da4-f3f5-41b1-9fce-a7292abaef6a",
+            "name": "switch_1",
+            "type": "BOOLEAN",
+            "linkIds": [
+              741
+            ],
+            "label": "refine_prompt",
+            "pos": [
+              -600.955078125,
+              694
+            ]
+          },
+          {
+            "id": "cd079967-6ff0-46d9-8b58-d52c2cdc5de5",
+            "name": "thinking",
+            "type": "BOOLEAN",
+            "linkIds": [
+              902
+            ],
+            "pos": [
+              -600.955078125,
+              714
+            ]
+          },
+          {
+            "id": "d98ec6b1-9955-48e0-874d-b99d10218329",
+            "name": "max_length",
+            "type": "INT",
+            "linkIds": [
+              903
+            ],
+            "pos": [
+              -600.955078125,
+              734
+            ]
+          },
+          {
+            "id": "420ee896-17c3-4e07-95fc-0ff309a6b836",
+            "name": "cfg",
+            "type": "FLOAT",
+            "linkIds": [
+              658
+            ],
+            "pos": [
+              -600.955078125,
+              774
+            ]
+          },
+          {
+            "id": "349c3f72-ba7a-4277-84ff-8029faa16019",
+            "name": "steps",
+            "type": "INT",
+            "linkIds": [
+              659
+            ],
+            "label": "steps",
+            "pos": [
+              -600.955078125,
+              794
+            ]
+          },
+          {
+            "id": "60df426d-f8ab-4ce2-8c82-42dc7cbf19d0",
+            "name": "switch",
+            "type": "BOOLEAN",
+            "linkIds": [
+              703
+            ],
+            "label": "custom_size",
+            "pos": [
+              -600.955078125,
+              814
+            ]
+          },
+          {
+            "id": "91c96cf8-057b-4da2-b71e-305541a3527e",
+            "name": "width",
+            "type": "INT",
+            "linkIds": [],
+            "localized_name": "width",
+            "pos": [
+              -600.955078125,
+              834
+            ]
+          },
+          {
+            "id": "661cc520-6bd0-4925-90ec-cecaa188b57d",
+            "name": "height",
+            "type": "INT",
+            "linkIds": [],
+            "localized_name": "height",
+            "pos": [
+              -600.955078125,
+              854
+            ]
+          },
+          {
+            "id": "9f0e91b8-5a4a-4f5a-a2a4-4ddc180df0fd",
+            "name": "scheduler",
+            "type": "COMBO",
+            "linkIds": [
+              662
+            ],
+            "label": "sampler",
+            "pos": [
+              -600.955078125,
+              874
+            ]
+          },
+          {
+            "id": "4710583f-3cb0-4091-87ab-dadd8a2e657c",
+            "name": "scheduler_1",
+            "type": "COMBO",
+            "linkIds": [
+              668
+            ],
+            "label": "scheduler",
+            "pos": [
+              -600.955078125,
+              894
+            ]
+          },
+          {
+            "id": "977ce57d-3764-491c-8d2d-543754cfbaf1",
+            "name": "seed",
+            "type": "INT",
+            "linkIds": [
+              667
+            ],
+            "pos": [
+              -600.955078125,
+              914
+            ]
+          },
+          {
+            "id": "143494fb-a40e-423f-be3b-ecc808b408b0",
+            "name": "unet_name",
+            "type": "COMBO",
+            "linkIds": [
+              663
+            ],
+            "pos": [
+              -600.955078125,
+              934
+            ]
+          },
+          {
+            "id": "d8528289-e121-45ed-9c31-e6370ce4ba5e",
+            "name": "clip_name",
+            "type": "COMBO",
+            "linkIds": [
+              664
+            ],
+            "pos": [
+              -600.955078125,
+              954
+            ]
+          },
+          {
+            "id": "f03d1fb0-d592-4997-b55e-e7a2549c36e5",
+            "name": "vae_name",
+            "type": "COMBO",
+            "linkIds": [
+              665
+            ],
+            "pos": [
+              -600.955078125,
+              974
+            ]
+          },
+          {
+            "id": "c2d95dbf-7f92-4c0b-a138-b9b5d1472e7f",
+            "name": "device",
+            "type": "COMBO",
+            "linkIds": [
+              807
+            ],
+            "label": "cache_device",
+            "pos": [
+              -600.955078125,
+              994
+            ]
+          },
+          {
+            "id": "974d6751-be03-4afc-911f-a0d43f7cb906",
+            "name": "dtype",
+            "type": "COMBO",
+            "linkIds": [
+              907
+            ],
+            "label": "dtype",
+            "pos": [
+              -600.955078125,
+              1014
+            ]
+          },
+          {
+            "id": "c11b216a-e05d-49a4-b776-293022d01a52",
+            "name": "clip_name_1",
+            "type": "COMBO",
+            "linkIds": [
+              746
+            ],
+            "label": "PE_model",
+            "pos": [
+              -600.955078125,
+              1034
+            ]
+          },
+          {
+            "id": "6bbe4c8a-0ce9-4576-9468-697a165b98b4",
+            "name": "images.image_1",
+            "type": "IMAGE",
+            "linkIds": [
+              917
+            ],
+            "label": "image_1",
+            "pos": [
+              -600.955078125,
+              1054
+            ]
+          },
+          {
+            "id": "5e9080e7-bbd0-4363-9e25-aaa201f9ff01",
+            "name": "images.image_2",
+            "type": "IMAGE",
+            "linkIds": [
+              916
+            ],
+            "label": "image_2",
+            "pos": [
+              -600.955078125,
+              1074
+            ]
+          },
+          {
+            "id": "29bd6732-17d4-4ca7-aa9f-dc118c6c008a",
+            "name": "images.image_3",
+            "type": "IMAGE",
+            "linkIds": [
+              712
+            ],
+            "label": "image_3",
+            "pos": [
+              -600.955078125,
+              1094
+            ]
+          },
+          {
+            "id": "c0899e22-8834-4c49-b0ec-5d2e1c9a4f9d",
+            "name": "images.image_4",
+            "type": "IMAGE",
+            "linkIds": [
+              713
+            ],
+            "label": "image_4",
+            "pos": [
+              -600.955078125,
+              1114
+            ]
+          },
+          {
+            "id": "f4bb2fe2-583b-429d-83dc-0af6d4d3fdf8",
+            "name": "images.image_5_1",
+            "type": "IMAGE",
+            "linkIds": [
+              714
+            ],
+            "label": "image_5",
+            "pos": [
+              -600.955078125,
+              1134
+            ]
+          },
+          {
+            "id": "4dc8dcc5-da5f-4dd4-82f4-479dabed8567",
+            "name": "images.image_6",
+            "type": "IMAGE",
+            "linkIds": [
+              715
+            ],
+            "label": "image_6",
+            "pos": [
+              -600.955078125,
+              1154
+            ]
+          },
+          {
+            "id": "58ac7e94-91ff-4992-9022-fd67902782eb",
+            "name": "images.image_7",
+            "type": "IMAGE",
+            "linkIds": [
+              716
+            ],
+            "label": "image_7",
+            "pos": [
+              -600.955078125,
+              1174
+            ]
+          },
+          {
+            "id": "b736a3f9-62a7-4b77-ad2b-9ed40a482949",
+            "name": "images.image_8",
+            "type": "IMAGE",
+            "linkIds": [
+              717
+            ],
+            "label": "image_8",
+            "pos": [
+              -600.955078125,
+              1194
+            ]
+          },
+          {
+            "id": "79883453-5e79-4003-a7ef-8d9156cffcc4",
+            "name": "images.image_9",
+            "type": "IMAGE",
+            "linkIds": [
+              718
+            ],
+            "label": "image_9",
+            "pos": [
+              -600.955078125,
+              1214
+            ]
+          },
+          {
+            "id": "68c8b3fa-d3fd-4281-82ba-09030a9918dc",
+            "name": "images.image_10",
+            "type": "IMAGE",
+            "linkIds": [
+              719
+            ],
+            "label": "image_10",
+            "pos": [
+              -600.955078125,
+              1234
+            ]
+          },
+          {
+            "id": "4139623a-68f6-4fa6-b950-74a13ec2926b",
+            "name": "control_pose",
+            "type": "IMAGE",
+            "linkIds": [
+              926
+            ],
+            "pos": [
+              -600.955078125,
+              1263
+            ]
+          },
+          {
+            "id": "294b2186-b641-4bb7-a149-08f6ffdcd9ce",
+            "name": "control_strength",
+            "type": "FLOAT",
+            "linkIds": [
+              925
+            ],
+            "pos": [
+              -600.955078125,
+              1292
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "f6f3effc-0961-4c17-b52c-a77c16ca6aa4",
+            "name": "IMAGE",
+            "type": "IMAGE",
+            "linkIds": [
+              650
+            ],
+            "localized_name": "IMAGE",
+            "pos": [
+              1984,
+              664
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 451,
+            "type": "UNETLoader",
+            "pos": [
+              -190,
+              410
+            ],
+            "size": [
+              510,
+              90
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "название_unet",
+                "name": "unet_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "unet_name"
+                },
+                "link": 663
+              },
+              {
+                "localized_name": "тип_данных_веса",
+                "name": "weight_dtype",
+                "type": "COMBO",
+                "widget": {
+                  "name": "weight_dtype"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "МОДЕЛЬ",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  688
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "UNETLoader",
+              "models": [
+                {
+                  "name": "qwen_image_2.1_int8_convrot.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/diffusion_models/qwen_image_2.1_int8_convrot.safetensors",
+                  "directory": "diffusion_models"
+                }
+              ]
+            },
+            "widgets_values": [
+              "qwen_image_2.1_int8_convrot.safetensors",
+              "default"
+            ],
+            "widgets_values_named": {
+              "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+              "weight_dtype": "default"
+            }
+          },
+          {
+            "id": 453,
+            "type": "CLIPLoader",
+            "pos": [
+              -190,
+              570
+            ],
+            "size": [
+              510,
+              120
+            ],
+            "flags": {},
+            "order": 3,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "название_clip",
+                "name": "clip_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "clip_name"
+                },
+                "link": 664
+              },
+              {
+                "localized_name": "тип",
+                "name": "type",
+                "type": "COMBO",
+                "widget": {
+                  "name": "type"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "устройство",
+                "name": "device",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "device"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": [
+                  721
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "CLIPLoader",
+              "models": [
+                {
+                  "name": "qwen3vl_8b_int8_convrot.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+                  "directory": "text_encoders"
+                }
+              ]
+            },
+            "widgets_values": [
+              "qwen3vl_8b_int8_convrot.safetensors",
+              "qwen_image",
+              "default"
+            ],
+            "widgets_values_named": {
+              "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+              "type": "qwen_image",
+              "device": "default"
+            }
+          },
+          {
+            "id": 454,
+            "type": "VAELoader",
+            "pos": [
+              -190,
+              770
+            ],
+            "size": [
+              510,
+              70
+            ],
+            "flags": {},
+            "order": 4,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "название_vae",
+                "name": "vae_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "vae_name"
+                },
+                "link": 665
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "VAE",
+                "name": "VAE",
+                "type": "VAE",
+                "links": [
+                  649,
+                  720,
+                  923
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "VAELoader",
+              "models": [
+                {
+                  "name": "qwen_image_2.1_vae_bf16.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/vae/qwen_image_2.1_vae_bf16.safetensors",
+                  "directory": "vae"
+                }
+              ]
+            },
+            "widgets_values": [
+              "qwen_image_2.1_vae_bf16.safetensors"
+            ],
+            "widgets_values_named": {
+              "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+            }
+          },
+          {
+            "id": 456,
+            "type": "EmptyLatentImage",
+            "pos": [
+              950,
+              1120
+            ],
+            "size": [
+              300,
+              120
+            ],
+            "flags": {},
+            "order": 5,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "ширина",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": 931
+              },
+              {
+                "localized_name": "высота",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": 932
+              },
+              {
+                "localized_name": "размер_пакета",
+                "name": "batch_size",
+                "type": "INT",
+                "widget": {
+                  "name": "batch_size"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "ЛАТЕНТНЫЙ",
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  684
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "EmptyLatentImage"
+            },
+            "widgets_values": [
+              1024,
+              1024,
+              1
+            ],
+            "widgets_values_named": {
+              "width": 1024,
+              "height": 1024,
+              "batch_size": 1
+            }
+          },
+          {
+            "id": 457,
+            "type": "VAEDecode",
+            "pos": [
+              2340,
+              650
+            ],
+            "size": [
+              230,
+              60
+            ],
+            "flags": {},
+            "order": 6,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "образцы",
+                "name": "samples",
+                "type": "LATENT",
+                "link": 651
+              },
+              {
+                "localized_name": "vae",
+                "name": "vae",
+                "type": "VAE",
+                "link": 649
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "ИЗОБРАЖЕНИЕ",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  650
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "VAEDecode"
+            }
+          },
+          {
+            "id": 458,
+            "type": "KSampler",
+            "pos": [
+              1950,
+              650
+            ],
+            "size": [
+              270,
+              270
+            ],
+            "flags": {},
+            "order": 7,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "модель",
+                "name": "model",
+                "type": "MODEL",
+                "link": 924
+              },
+              {
+                "localized_name": "положительный",
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 722
+              },
+              {
+                "localized_name": "отрицательный",
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 723
+              },
+              {
+                "localized_name": "латентное_изображение",
+                "name": "latent_image",
+                "type": "LATENT",
+                "link": 682
+              },
+              {
+                "localized_name": "сид",
+                "name": "seed",
+                "type": "INT",
+                "widget": {
+                  "name": "seed"
+                },
+                "link": 667
+              },
+              {
+                "localized_name": "шаги",
+                "name": "steps",
+                "type": "INT",
+                "widget": {
+                  "name": "steps"
+                },
+                "link": 659
+              },
+              {
+                "localized_name": "cfg",
+                "name": "cfg",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "cfg"
+                },
+                "link": 658
+              },
+              {
+                "localized_name": "название_сэмплера",
+                "name": "sampler_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "sampler_name"
+                },
+                "link": 662
+              },
+              {
+                "localized_name": "scheduler",
+                "name": "scheduler",
+                "type": "COMBO",
+                "widget": {
+                  "name": "scheduler"
+                },
+                "link": 668
+              },
+              {
+                "localized_name": "шумоподавление",
+                "name": "denoise",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "denoise"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "ЛАТЕНТНЫЙ",
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  651
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "KSampler"
+            },
+            "widgets_values": [
+              0,
+              "randomize",
+              25,
+              1,
+              "euler",
+              "simple",
+              1
+            ],
+            "widgets_values_named": {
+              "seed": 0,
+              "control_after_generate": "randomize",
+              "steps": 25,
+              "cfg": 1,
+              "sampler_name": "euler",
+              "scheduler": "simple",
+              "denoise": 1
+            }
+          },
+          {
+            "id": 468,
+            "type": "ComfySwitchNode",
+            "pos": [
+              1240,
+              1120
+            ],
+            "size": [
+              270,
+              80
+            ],
+            "flags": {},
+            "order": 8,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "если_ложь",
+                "name": "on_false",
+                "shape": 7,
+                "type": "LATENT",
+                "link": 724
+              },
+              {
+                "localized_name": "если_истина",
+                "name": "on_true",
+                "shape": 7,
+                "type": "LATENT",
+                "link": 684
+              },
+              {
+                "localized_name": "переключатель",
+                "name": "switch",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "switch"
+                },
+                "link": 703
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "выход",
+                "name": "output",
+                "type": "LATENT",
+                "links": [
+                  682
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ComfySwitchNode"
+            },
+            "widgets_values": [
+              false
+            ],
+            "widgets_values_named": {
+              "switch": false
+            }
+          },
+          {
+            "id": 469,
+            "type": "QwenImage21Cache",
+            "pos": [
+              1180,
+              460
+            ],
+            "size": [
+              270,
+              90
+            ],
+            "flags": {},
+            "order": 9,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 688
+              },
+              {
+                "localized_name": "device",
+                "name": "device",
+                "type": "COMBO",
+                "widget": {
+                  "name": "device"
+                },
+                "link": 807
+              },
+              {
+                "localized_name": "dtype",
+                "name": "dtype",
+                "type": "COMBO",
+                "widget": {
+                  "name": "dtype"
+                },
+                "link": 907
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "МОДЕЛЬ",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  921
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "QwenImage21Cache"
+            },
+            "widgets_values": [
+              "auto",
+              "default"
+            ],
+            "widgets_values_named": {
+              "device": "auto",
+              "dtype": "default"
+            }
+          },
+          {
+            "id": 474,
+            "type": "TextEncodeQwenImage21",
+            "pos": [
+              500,
+              430
+            ],
+            "size": [
+              460,
+              520
+            ],
+            "flags": {},
+            "order": 10,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "clip",
+                "name": "clip",
+                "type": "CLIP",
+                "link": 721
+              },
+              {
+                "localized_name": "image_1",
+                "name": "images.image_1",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 916
+              },
+              {
+                "localized_name": "vae",
+                "name": "vae",
+                "shape": 7,
+                "type": "VAE",
+                "link": 720
+              },
+              {
+                "localized_name": "prompt",
+                "name": "prompt",
+                "type": "STRING",
+                "widget": {
+                  "name": "prompt"
+                },
+                "link": 743
+              },
+              {
+                "localized_name": "negative_prompt",
+                "name": "negative_prompt",
+                "type": "STRING",
+                "widget": {
+                  "name": "negative_prompt"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "resolution",
+                "name": "resolution",
+                "type": "INT",
+                "widget": {
+                  "name": "resolution"
+                },
+                "link": 725
+              },
+              {
+                "localized_name": "image_12",
+                "name": "images.image_12",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": null
+              },
+              {
+                "localized_name": "image_4",
+                "name": "images.image_4",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 713
+              },
+              {
+                "localized_name": "image_5",
+                "name": "images.image_5",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 714
+              },
+              {
+                "localized_name": "image_6",
+                "name": "images.image_6",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 715
+              },
+              {
+                "localized_name": "image_7",
+                "name": "images.image_7",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 716
+              },
+              {
+                "localized_name": "image_8",
+                "name": "images.image_8",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 717
+              },
+              {
+                "localized_name": "image_9",
+                "name": "images.image_9",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 718
+              },
+              {
+                "localized_name": "image_10",
+                "name": "images.image_10",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 719
+              },
+              {
+                "localized_name": "image_11",
+                "name": "images.image_11",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": null
+              },
+              {
+                "localized_name": "image_2",
+                "name": "images.image_2",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": null
+              },
+              {
+                "localized_name": "image_3",
+                "name": "images.image_3",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 712
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "положительный",
+                "name": "positive",
+                "type": "CONDITIONING",
+                "links": [
+                  722
+                ]
+              },
+              {
+                "localized_name": "отрицательный",
+                "name": "negative",
+                "type": "CONDITIONING",
+                "links": [
+                  723
+                ]
+              },
+              {
+                "localized_name": "латент",
+                "name": "latent",
+                "type": "LATENT",
+                "links": [
+                  724
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "TextEncodeQwenImage21"
+            },
+            "widgets_values": [
+              "",
+              "old pose retained, duplicate arms, extra limbs, extra fingers, detached hands, changed face, changed hairstyle, changed outfit, changed body proportions, mismatched style, sketch lines, mannequin joints, blur",
+              1024
+            ],
+            "widgets_values_named": {
+              "prompt": "",
+              "negative_prompt": "old pose retained, duplicate arms, extra limbs, extra fingers, detached hands, changed face, changed hairstyle, changed outfit, changed body proportions, mismatched style, sketch lines, mannequin joints, blur",
+              "resolution": 1024
+            }
+          },
+          {
+            "id": 477,
+            "type": "CLIPLoader",
+            "pos": [
+              -180,
+              -480
+            ],
+            "size": [
+              530,
+              120
+            ],
+            "flags": {},
+            "order": 11,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "название_clip",
+                "name": "clip_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "clip_name"
+                },
+                "link": 746
+              },
+              {
+                "localized_name": "тип",
+                "name": "type",
+                "type": "COMBO",
+                "widget": {
+                  "name": "type"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "устройство",
+                "name": "device",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "device"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": [
+                  800
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "CLIPLoader",
+              "models": [
+                {
+                  "name": "qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors",
+                  "directory": "text_encoders"
+                }
+              ]
+            },
+            "widgets_values": [
+              "qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors",
+              "qwen_image",
+              "default"
+            ],
+            "widgets_values_named": {
+              "clip_name": "qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors",
+              "type": "qwen_image",
+              "device": "default"
+            }
+          },
+          {
+            "id": 479,
+            "type": "PrimitiveStringMultiline",
+            "pos": [
+              -180,
+              10
+            ],
+            "size": [
+              620,
+              240
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "значение",
+                "name": "value",
+                "type": "STRING",
+                "widget": {
+                  "name": "value"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "СТРОКА",
+                "name": "STRING",
+                "type": "STRING",
+                "links": [
+                  901
+                ]
+              }
+            ],
+            "title": "Pose description instruction",
+            "properties": {
+              "Node name for S&R": "PrimitiveStringMultiline"
+            },
+            "widgets_values": [
+              "Describe a pose so an artist can place the torso, arms, and legs. Give only the main body action and relative joint positions, in at most 42 words. Format: Body: ... Legs: ... Arms: ... . Body refers to the posture of the torso, such as upright, leaning, sitting or kneeling. The source character keeps its original camera viewpoint."
+            ],
+            "widgets_values_named": {
+              "value": "Describe a pose so an artist can place the torso, arms, and legs. Give only the main body action and relative joint positions, in at most 42 words. Format: Body: ... Legs: ... Arms: ... . Body refers to the posture of the torso, such as upright, leaning, sitting or kneeling. The source character keeps its original camera viewpoint."
+            }
+          },
+          {
+            "id": 480,
+            "type": "PreviewAny",
+            "pos": [
+              1040,
+              -480
+            ],
+            "size": [
+              470,
+              680
+            ],
+            "flags": {},
+            "order": 12,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "источник",
+                "name": "source",
+                "type": "*",
+                "link": 791
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "СТРОКА",
+                "name": "STRING",
+                "type": "STRING",
+                "links": [
+                  743
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "PreviewAny"
+            },
+            "widgets_values": [],
+            "widgets_values_named": {}
+          },
+          {
+            "id": 484,
+            "type": "ComfySwitchNode",
+            "pos": [
+              620,
+              120
+            ],
+            "size": [
+              270,
+              80
+            ],
+            "flags": {},
+            "order": 13,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "если_ложь",
+                "name": "on_false",
+                "shape": 7,
+                "type": "STRING",
+                "link": 739
+              },
+              {
+                "localized_name": "если_истина",
+                "name": "on_true",
+                "shape": 7,
+                "type": "STRING",
+                "link": 920
+              },
+              {
+                "localized_name": "переключатель",
+                "name": "switch",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "switch"
+                },
+                "link": 741
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "выход",
+                "name": "output",
+                "type": "STRING",
+                "links": [
+                  791
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ComfySwitchNode"
+            },
+            "widgets_values": [
+              false
+            ],
+            "widgets_values_named": {
+              "switch": false
+            }
+          },
+          {
+            "id": 500,
+            "type": "TextGenerate",
+            "pos": [
+              500,
+              -480
+            ],
+            "size": [
+              400,
+              460
+            ],
+            "flags": {},
+            "order": 14,
+            "mode": 0,
+            "showAdvanced": true,
+            "inputs": [
+              {
+                "localized_name": "clip",
+                "name": "clip",
+                "type": "CLIP",
+                "link": 800
+              },
+              {
+                "localized_name": "изображение",
+                "name": "image",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 917
+              },
+              {
+                "localized_name": "видео",
+                "name": "video",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": null
+              },
+              {
+                "localized_name": "аудио",
+                "name": "audio",
+                "shape": 7,
+                "type": "AUDIO",
+                "link": null
+              },
+              {
+                "localized_name": "system_prompt",
+                "name": "system_prompt",
+                "shape": 7,
+                "type": "STRING",
+                "link": 901
+              },
+              {
+                "localized_name": "запрос",
+                "name": "prompt",
+                "type": "STRING",
+                "widget": {
+                  "name": "prompt"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "максимальная длина",
+                "name": "max_length",
+                "type": "INT",
+                "widget": {
+                  "name": "max_length"
+                },
+                "link": 903
+              },
+              {
+                "localized_name": "режим выборки",
+                "name": "sampling_mode",
+                "type": "COMFY_DYNAMICCOMBO_V3",
+                "widget": {
+                  "name": "sampling_mode"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "мышление",
+                "name": "thinking",
+                "shape": 7,
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "thinking"
+                },
+                "link": 902
+              },
+              {
+                "localized_name": "use_default_template",
+                "name": "use_default_template",
+                "shape": 7,
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "use_default_template"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "mtp",
+                "name": "mtp",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "mtp"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "сгенерированный текст",
+                "name": "generated_text",
+                "type": "STRING",
+                "links": [
+                  919
+                ]
+              },
+              {
+                "localized_name": "рассуждения",
+                "name": "thinking",
+                "type": "STRING",
+                "links": null
+              }
+            ],
+            "title": "Read the pose sketch",
+            "properties": {
+              "Node name for S&R": "TextGenerate"
+            },
+            "widgets_values": [
+              "Name the posture first: standing, sitting, kneeling, crouching, lying, or another body action. Then describe the placement of the knees, feet, elbows, and hands. Use three compact English clauses labeled Body, Legs, and Arms.",
+              112,
+              "off",
+              false,
+              true,
+              "auto"
+            ],
+            "widgets_values_named": {
+              "prompt": "Name the posture first: standing, sitting, kneeling, crouching, lying, or another body action. Then describe the placement of the knees, feet, elbows, and hands. Use three compact English clauses labeled Body, Legs, and Arms.",
+              "max_length": 112,
+              "sampling_mode": "off",
+              "thinking": false,
+              "use_default_template": true,
+              "mtp": "auto"
+            }
+          },
+          {
+            "id": 509,
+            "type": "StringConcatenate",
+            "pos": [
+              850,
+              -195
+            ],
+            "size": [
+              340,
+              166
+            ],
+            "flags": {},
+            "order": 15,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "строка_a",
+                "name": "string_a",
+                "type": "STRING",
+                "widget": {
+                  "name": "string_a"
+                },
+                "link": 918
+              },
+              {
+                "localized_name": "строка_b",
+                "name": "string_b",
+                "type": "STRING",
+                "widget": {
+                  "name": "string_b"
+                },
+                "link": 919
+              },
+              {
+                "localized_name": "разделитель",
+                "name": "delimiter",
+                "type": "STRING",
+                "widget": {
+                  "name": "delimiter"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "СТРОКА",
+                "name": "STRING",
+                "type": "STRING",
+                "links": [
+                  920
+                ]
+              }
+            ],
+            "title": "Add the pose to the prompt",
+            "properties": {
+              "Node name for S&R": "StringConcatenate"
+            },
+            "widgets_values": [
+              "",
+              "",
+              " Target pose: "
+            ],
+            "widgets_values_named": {
+              "string_a": "",
+              "string_b": "",
+              "delimiter": " Target pose: "
+            }
+          },
+          {
+            "id": 515,
+            "type": "ModelPatchLoader",
+            "pos": [
+              710,
+              1340
+            ],
+            "size": [
+              420,
+              70
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "название",
+                "name": "name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "name"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "ПАТЧ_МОДЕЛИ",
+                "name": "MODEL_PATCH",
+                "type": "MODEL_PATCH",
+                "links": [
+                  922
+                ]
+              }
+            ],
+            "title": "Qwen 2.1 Fun ControlNet INT8",
+            "properties": {
+              "Node name for S&R": "ModelPatchLoader"
+            },
+            "widgets_values": [
+              "qwen_image_2.1_fun_controlnet_union_int8_convrot.safetensors"
+            ],
+            "widgets_values_named": {
+              "name": "qwen_image_2.1_fun_controlnet_union_int8_convrot.safetensors"
+            }
+          },
+          {
+            "id": 516,
+            "type": "QwenImageDiffsynthControlnet",
+            "pos": [
+              1550,
+              450
+            ],
+            "size": [
+              330,
+              190
+            ],
+            "flags": {},
+            "order": 16,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "модель",
+                "name": "model",
+                "type": "MODEL",
+                "link": 921
+              },
+              {
+                "localized_name": "патч_модели",
+                "name": "model_patch",
+                "type": "MODEL_PATCH",
+                "link": 922
+              },
+              {
+                "localized_name": "vae",
+                "name": "vae",
+                "type": "VAE",
+                "link": 923
+              },
+              {
+                "localized_name": "изображение",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 929
+              },
+              {
+                "localized_name": "маска",
+                "name": "mask",
+                "shape": 7,
+                "type": "MASK",
+                "link": null
+              },
+              {
+                "localized_name": "интенсивность",
+                "name": "strength",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "strength"
+                },
+                "link": 925
+              },
+              {
+                "localized_name": "start_percent",
+                "name": "start_percent",
+                "shape": 7,
+                "type": "FLOAT",
+                "widget": {
+                  "name": "start_percent"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "end_percent",
+                "name": "end_percent",
+                "shape": 7,
+                "type": "FLOAT",
+                "widget": {
+                  "name": "end_percent"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "МОДЕЛЬ",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  924
+                ]
+              }
+            ],
+            "title": "Привязка к скелету",
+            "properties": {
+              "Node name for S&R": "QwenImageDiffsynthControlnet"
+            },
+            "widgets_values": [
+              0.85,
+              0,
+              0.8
+            ],
+            "widgets_values_named": {
+              "strength": 0.85,
+              "start_percent": 0,
+              "end_percent": 0.8
+            }
+          },
+          {
+            "id": 517,
+            "type": "ComfyMathExpression",
+            "pos": [
+              -190,
+              1305
+            ],
+            "size": [
+              290,
+              145
+            ],
+            "flags": {},
+            "order": 17,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "a",
+                "name": "values.a",
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 927
+              },
+              {
+                "localized_name": "b",
+                "name": "values.b",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": null
+              },
+              {
+                "localized_name": "выражение",
+                "name": "expression",
+                "type": "STRING",
+                "widget": {
+                  "name": "expression"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "ПЛАВАЮЩИЙ",
+                "name": "FLOAT",
+                "type": "FLOAT",
+                "links": [
+                  928
+                ]
+              },
+              {
+                "localized_name": "ЦЕЛОЕ",
+                "name": "INT",
+                "type": "INT",
+                "links": []
+              },
+              {
+                "localized_name": "BOOL",
+                "name": "BOOL",
+                "type": "BOOLEAN",
+                "links": []
+              }
+            ],
+            "title": "Размер кадра",
+            "properties": {
+              "Node name for S&R": "ComfyMathExpression"
+            },
+            "widgets_values": [
+              "max(0.01, a * a / 1048576)"
+            ],
+            "widgets_values_named": {
+              "expression": "max(0.01, a * a / 1048576)"
+            }
+          },
+          {
+            "id": 518,
+            "type": "ImageScaleToTotalPixels",
+            "pos": [
+              200,
+              1305
+            ],
+            "size": [
+              360,
+              144
+            ],
+            "flags": {},
+            "order": 18,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "изображение",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 926
+              },
+              {
+                "localized_name": "метод_апскейла",
+                "name": "upscale_method",
+                "type": "COMBO",
+                "widget": {
+                  "name": "upscale_method"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "мегапиксели",
+                "name": "megapixels",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "megapixels"
+                },
+                "link": 928
+              },
+              {
+                "localized_name": "шаги разрешения",
+                "name": "resolution_steps",
+                "type": "INT",
+                "widget": {
+                  "name": "resolution_steps"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "ИЗОБРАЖЕНИЕ",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  929,
+                  930
+                ]
+              }
+            ],
+            "title": "Размер скелета",
+            "properties": {
+              "Node name for S&R": "ImageScaleToTotalPixels"
+            },
+            "widgets_values": [
+              "lanczos",
+              0.25,
+              32
+            ],
+            "widgets_values_named": {
+              "upscale_method": "lanczos",
+              "megapixels": 0.25,
+              "resolution_steps": 32
+            }
+          },
+          {
+            "id": 519,
+            "type": "GetImageSize",
+            "pos": [
+              600,
+              1140
+            ],
+            "size": [
+              300,
+              90
+            ],
+            "flags": {},
+            "order": 19,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "изображение",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 930
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "width",
+                "name": "width",
+                "type": "INT",
+                "links": [
+                  931
+                ]
+              },
+              {
+                "localized_name": "height",
+                "name": "height",
+                "type": "INT",
+                "links": [
+                  932
+                ]
+              },
+              {
+                "localized_name": "batch_size",
+                "name": "batch_size",
+                "type": "INT",
+                "links": []
+              }
+            ],
+            "title": "Пропорции кадра по рисунку",
+            "properties": {
+              "Node name for S&R": "GetImageSize"
+            }
+          }
+        ],
+        "groups": [
+          {
+            "id": 34,
+            "title": "Models",
+            "bounding": [
+              -200,
+              300,
+              530,
+              590
+            ],
+            "color": "#3f789e",
+            "flags": {}
+          },
+          {
+            "id": 35,
+            "title": "Image Size",
+            "bounding": [
+              -200,
+              920,
+              530,
+              250
+            ],
+            "color": "#3f789e",
+            "flags": {}
+          },
+          {
+            "id": 36,
+            "title": "Conditioning",
+            "bounding": [
+              360,
+              300,
+              700,
+              860
+            ],
+            "color": "#3f789e",
+            "flags": {}
+          },
+          {
+            "id": 37,
+            "title": "Sampling",
+            "bounding": [
+              1090,
+              300,
+              470,
+              860
+            ],
+            "color": "#3f789e",
+            "flags": {}
+          },
+          {
+            "id": 38,
+            "title": "Prompt Enhancer",
+            "bounding": [
+              -200,
+              -560,
+              1750,
+              830
+            ],
+            "color": "#3f789e",
+            "flags": {}
+          }
+        ],
+        "links": [
+          {
+            "id": 649,
+            "origin_id": 454,
+            "origin_slot": 0,
+            "target_id": 457,
+            "target_slot": 1,
+            "type": "VAE"
+          },
+          {
+            "id": 650,
+            "origin_id": 457,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 651,
+            "origin_id": 458,
+            "origin_slot": 0,
+            "target_id": 457,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 682,
+            "origin_id": 468,
+            "origin_slot": 0,
+            "target_id": 458,
+            "target_slot": 3,
+            "type": "LATENT"
+          },
+          {
+            "id": 684,
+            "origin_id": 456,
+            "origin_slot": 0,
+            "target_id": 468,
+            "target_slot": 1,
+            "type": "LATENT"
+          },
+          {
+            "id": 688,
+            "origin_id": 451,
+            "origin_slot": 0,
+            "target_id": 469,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 722,
+            "origin_id": 474,
+            "origin_slot": 0,
+            "target_id": 458,
+            "target_slot": 1,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 723,
+            "origin_id": 474,
+            "origin_slot": 1,
+            "target_id": 458,
+            "target_slot": 2,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 724,
+            "origin_id": 474,
+            "origin_slot": 2,
+            "target_id": 468,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 791,
+            "origin_id": 484,
+            "origin_slot": 0,
+            "target_id": 480,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 739,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 484,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 741,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 484,
+            "target_slot": 2,
+            "type": "BOOLEAN"
+          },
+          {
+            "id": 658,
+            "origin_id": -10,
+            "origin_slot": 5,
+            "target_id": 458,
+            "target_slot": 6,
+            "type": "FLOAT"
+          },
+          {
+            "id": 659,
+            "origin_id": -10,
+            "origin_slot": 6,
+            "target_id": 458,
+            "target_slot": 5,
+            "type": "INT"
+          },
+          {
+            "id": 703,
+            "origin_id": -10,
+            "origin_slot": 7,
+            "target_id": 468,
+            "target_slot": 2,
+            "type": "BOOLEAN"
+          },
+          {
+            "id": 662,
+            "origin_id": -10,
+            "origin_slot": 10,
+            "target_id": 458,
+            "target_slot": 7,
+            "type": "COMBO"
+          },
+          {
+            "id": 668,
+            "origin_id": -10,
+            "origin_slot": 11,
+            "target_id": 458,
+            "target_slot": 8,
+            "type": "COMBO"
+          },
+          {
+            "id": 667,
+            "origin_id": -10,
+            "origin_slot": 12,
+            "target_id": 458,
+            "target_slot": 4,
+            "type": "INT"
+          },
+          {
+            "id": 663,
+            "origin_id": -10,
+            "origin_slot": 13,
+            "target_id": 451,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 664,
+            "origin_id": -10,
+            "origin_slot": 14,
+            "target_id": 453,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 665,
+            "origin_id": -10,
+            "origin_slot": 15,
+            "target_id": 454,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 807,
+            "origin_id": -10,
+            "origin_slot": 16,
+            "target_id": 469,
+            "target_slot": 1,
+            "type": "COMBO"
+          },
+          {
+            "id": 907,
+            "origin_id": -10,
+            "origin_slot": 17,
+            "target_id": 469,
+            "target_slot": 2,
+            "type": "COMBO"
+          },
+          {
+            "id": 746,
+            "origin_id": -10,
+            "origin_slot": 18,
+            "target_id": 477,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 918,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 509,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 919,
+            "origin_id": 500,
+            "origin_slot": 0,
+            "target_id": 509,
+            "target_slot": 1,
+            "type": "STRING"
+          },
+          {
+            "id": 920,
+            "origin_id": 509,
+            "origin_slot": 0,
+            "target_id": 484,
+            "target_slot": 1,
+            "type": "STRING"
+          },
+          {
+            "id": 921,
+            "origin_id": 469,
+            "origin_slot": 0,
+            "target_id": 516,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 922,
+            "origin_id": 515,
+            "origin_slot": 0,
+            "target_id": 516,
+            "target_slot": 1,
+            "type": "MODEL_PATCH"
+          },
+          {
+            "id": 923,
+            "origin_id": 454,
+            "origin_slot": 0,
+            "target_id": 516,
+            "target_slot": 2,
+            "type": "VAE"
+          },
+          {
+            "id": 924,
+            "origin_id": 516,
+            "origin_slot": 0,
+            "target_id": 458,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 926,
+            "origin_id": -10,
+            "origin_slot": 29,
+            "target_id": 518,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 929,
+            "origin_id": 518,
+            "origin_slot": 0,
+            "target_id": 516,
+            "target_slot": 3,
+            "type": "IMAGE"
+          },
+          {
+            "id": 930,
+            "origin_id": 518,
+            "origin_slot": 0,
+            "target_id": 519,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 931,
+            "origin_id": 519,
+            "origin_slot": 0,
+            "target_id": 456,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 932,
+            "origin_id": 519,
+            "origin_slot": 1,
+            "target_id": 456,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 925,
+            "origin_id": -10,
+            "origin_slot": 30,
+            "target_id": 516,
+            "target_slot": 5,
+            "type": "FLOAT"
+          },
+          {
+            "id": 721,
+            "origin_id": 453,
+            "origin_slot": 0,
+            "target_id": 474,
+            "target_slot": 0,
+            "type": "CLIP"
+          },
+          {
+            "id": 916,
+            "origin_id": -10,
+            "origin_slot": 20,
+            "target_id": 474,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 720,
+            "origin_id": 454,
+            "origin_slot": 0,
+            "target_id": 474,
+            "target_slot": 2,
+            "type": "VAE"
+          },
+          {
+            "id": 743,
+            "origin_id": 480,
+            "origin_slot": 0,
+            "target_id": 474,
+            "target_slot": 3,
+            "type": "STRING"
+          },
+          {
+            "id": 725,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 474,
+            "target_slot": 5,
+            "type": "INT"
+          },
+          {
+            "id": 713,
+            "origin_id": -10,
+            "origin_slot": 22,
+            "target_id": 474,
+            "target_slot": 7,
+            "type": "IMAGE"
+          },
+          {
+            "id": 714,
+            "origin_id": -10,
+            "origin_slot": 23,
+            "target_id": 474,
+            "target_slot": 8,
+            "type": "IMAGE"
+          },
+          {
+            "id": 715,
+            "origin_id": -10,
+            "origin_slot": 24,
+            "target_id": 474,
+            "target_slot": 9,
+            "type": "IMAGE"
+          },
+          {
+            "id": 716,
+            "origin_id": -10,
+            "origin_slot": 25,
+            "target_id": 474,
+            "target_slot": 10,
+            "type": "IMAGE"
+          },
+          {
+            "id": 717,
+            "origin_id": -10,
+            "origin_slot": 26,
+            "target_id": 474,
+            "target_slot": 11,
+            "type": "IMAGE"
+          },
+          {
+            "id": 718,
+            "origin_id": -10,
+            "origin_slot": 27,
+            "target_id": 474,
+            "target_slot": 12,
+            "type": "IMAGE"
+          },
+          {
+            "id": 719,
+            "origin_id": -10,
+            "origin_slot": 28,
+            "target_id": 474,
+            "target_slot": 13,
+            "type": "IMAGE"
+          },
+          {
+            "id": 712,
+            "origin_id": -10,
+            "origin_slot": 21,
+            "target_id": 474,
+            "target_slot": 16,
+            "type": "IMAGE"
+          },
+          {
+            "id": 800,
+            "origin_id": 477,
+            "origin_slot": 0,
+            "target_id": 500,
+            "target_slot": 0,
+            "type": "CLIP"
+          },
+          {
+            "id": 917,
+            "origin_id": -10,
+            "origin_slot": 19,
+            "target_id": 500,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 901,
+            "origin_id": 479,
+            "origin_slot": 0,
+            "target_id": 500,
+            "target_slot": 4,
+            "type": "STRING"
+          },
+          {
+            "id": 903,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 500,
+            "target_slot": 6,
+            "type": "INT"
+          },
+          {
+            "id": 902,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 500,
+            "target_slot": 8,
+            "type": "BOOLEAN"
+          },
+          {
+            "id": 927,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 517,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 928,
+            "origin_id": 517,
+            "origin_slot": 0,
+            "target_id": 518,
+            "target_slot": 2,
+            "type": "FLOAT"
+          }
+        ],
+        "extra": {}
+      }
+    ]
+  },
+  "config": {},
+  "extra": {
+    "frontendVersion": "1.59.6",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true,
+    "ds": {
+      "scale": 0.77,
+      "offset": [
+        76,
+        68
+      ]
+    }
+  },
+  "version": 0.4
+}
