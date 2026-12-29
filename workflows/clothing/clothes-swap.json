@@ -1,18 +1,18 @@
 {
-  "id": "74bb7e91-e1c4-469c-8b24-2787db4c644c",
+  "id": "54bb395d-3e60-4c94-b525-85523901575b",
   "revision": 0,
-  "last_node_id": 502,
-  "last_link_id": 904,
+  "last_node_id": 501,
+  "last_link_id": 903,
   "nodes": [
     {
       "id": 459,
       "type": "bc1c967a-7f6a-4be9-a372-dad16e4f28e3",
       "pos": [
-        454,
-        510
+        480,
+        2420
       ],
       "size": [
-        650,
+        420,
         760
       ],
       "flags": {},
@@ -26,7 +26,7 @@
           "widget": {
             "name": "prompt"
           },
-          "link": 904
+          "link": null
         },
         {
           "label": "refine_prompt",
@@ -188,6 +188,7 @@
         false,
         false,
         4096,
+        "",
         1,
         25,
         false,
@@ -209,6 +210,7 @@
         "switch_1": false,
         "thinking": false,
         "max_length": 4096,
+        "negative_prompt": "",
         "cfg": 1,
         "steps": 25,
         "switch": false,
@@ -224,18 +226,18 @@
         "dtype": "default",
         "clip_name_1": "qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors"
       },
-      "title": "Qwen Image 2.1 · настройки"
+      "title": "3. Qwen Image 2.1 — смена одежды"
     },
     {
       "id": 461,
       "type": "SaveImageAdvanced",
       "pos": [
-        1174,
-        110
+        1410,
+        2420
       ],
       "size": [
-        464,
-        560
+        710,
+        760
       ],
       "flags": {},
       "order": 6,
@@ -270,22 +272,20 @@
         "format.bit_depth": "8-bit",
         "format.input_color_space": "sRGB"
       },
-      "title": "Результат · PNG"
+      "title": "Сохранить результат"
     },
     {
       "id": 463,
       "type": "MarkdownNote",
       "pos": [
-        64,
-        816
+        -360,
+        2410
       ],
       "size": [
-        305,
+        420,
         620
       ],
-      "flags": {
-        "collapsed": true
-      },
+      "flags": {},
       "order": 0,
       "mode": 0,
       "inputs": [],
@@ -305,12 +305,12 @@
       "id": 470,
       "type": "LoadImage",
       "pos": [
-        64,
-        110
+        140,
+        2420
       ],
       "size": [
-        322,
-        304
+        290,
+        110
       ],
       "flags": {},
       "order": 1,
@@ -342,18 +342,18 @@
         "image": "",
         "upload": "image"
       },
-      "title": "Фото человека"
+      "title": "1. Фото человека"
     },
     {
       "id": 472,
       "type": "ImageCompare",
       "pos": [
-        1174,
-        715
+        2160,
+        2420
       ],
       "size": [
-        464,
-        470
+        660,
+        760
       ],
       "flags": {},
       "order": 7,
@@ -384,12 +384,12 @@
       "id": 475,
       "type": "LoadImage",
       "pos": [
-        64,
-        448
+        140,
+        2810
       ],
       "size": [
-        322,
-        304
+        290,
+        110
       ],
       "flags": {},
       "order": 2,
@@ -420,22 +420,20 @@
         "image": "",
         "upload": "image"
       },
-      "title": "Референс одежды"
+      "title": "2. Референс одежды"
     },
     {
       "id": 476,
       "type": "MarkdownNote",
       "pos": [
-        64,
-        884
+        -840,
+        2410
       ],
       "size": [
-        305,
+        420,
         620
       ],
-      "flags": {
-        "collapsed": true
-      },
+      "flags": {},
       "order": 3,
       "mode": 0,
       "inputs": [],
@@ -455,16 +453,14 @@
       "id": 501,
       "type": "MarkdownNote",
       "pos": [
-        64,
-        952
+        920,
+        2730
       ],
       "size": [
-        305,
+        420,
         480
       ],
-      "flags": {
-        "collapsed": true
-      },
+      "flags": {},
       "order": 4,
       "mode": 0,
       "inputs": [],
@@ -479,44 +475,6 @@
       },
       "color": "#222",
       "bgcolor": "#000"
-    },
-    {
-      "id": 502,
-      "type": "PrimitiveStringMultiline",
-      "flags": {},
-      "order": 0,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "STRING",
-          "localized_name": "STRING",
-          "type": "STRING",
-          "links": [
-            904
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "PrimitiveStringMultiline"
-      },
-      "widgets_values": [
-        "Replace the clothing on the person in <image1> with the garment shown in <image2>. Match the garment's color, fabric texture, cut, stitching, buttons and visible details. Fit it naturally to the person's existing body shape and pose, with realistic folds and shadows. Preserve the person's identity, face, expression, hair, hands and accessories, as well as the original background, lighting, framing and camera angle. Preserve all clothing items that are outside the area covered by the reference garment."
-      ],
-      "widgets_values_named": {
-        "value": "Replace the clothing on the person in <image1> with the garment shown in <image2>. Match the garment's color, fabric texture, cut, stitching, buttons and visible details. Fit it naturally to the person's existing body shape and pose, with realistic folds and shadows. Preserve the person's identity, face, expression, hair, hands and accessories, as well as the original background, lighting, framing and camera angle. Preserve all clothing items that are outside the area covered by the reference garment."
-      },
-      "title": "Основной промпт",
-      "pos": [
-        454,
-        110
-      ],
-      "size": [
-        650,
-        350
-      ],
-      "color": "#244257",
-      "bgcolor": "#203443"
     }
   ],
   "links": [
@@ -559,44 +517,9 @@
       461,
       0,
       "IMAGE"
-    ],
-    [
-      904,
-      502,
-      0,
-      459,
-      0,
-      "STRING"
     ]
   ],
-  "groups": [
-    {
-      "id": 1,
-      "title": "1. Вход",
-      "bounding": [
-        40,
-        48,
-        370,
-        1000
-      ],
-      "color": "#3d647c",
-      "font_size": 24,
-      "flags": {}
-    },
-    {
-      "id": 2,
-      "title": "2. Промпт и обработка",
-      "bounding": [
-        430,
-        48,
-        1234,
-        1302
-      ],
-      "color": "#405f72",
-      "font_size": 24,
-      "flags": {}
-    }
-  ],
+  "groups": [],
   "definitions": {
     "subgraphs": [
       {
@@ -692,6 +615,18 @@
             "pos": [
               -600.955078125,
               734
+            ]
+          },
+          {
+            "id": "d4c1377f-7fbc-4519-b83c-9a3b9c2de104",
+            "name": "negative_prompt",
+            "type": "STRING",
+            "linkIds": [
+              727
+            ],
+            "pos": [
+              -600.955078125,
+              754
             ]
           },
           {
@@ -1582,7 +1517,7 @@
                 "widget": {
                   "name": "negative_prompt"
                 },
-                "link": null
+                "link": 727
               },
               {
                 "localized_name": "resolution",
@@ -2330,7 +2265,7 @@
           {
             "id": 658,
             "origin_id": -10,
-            "origin_slot": 5,
+            "origin_slot": 6,
             "target_id": 458,
             "target_slot": 6,
             "type": "FLOAT"
@@ -2338,7 +2273,7 @@
           {
             "id": 659,
             "origin_id": -10,
-            "origin_slot": 6,
+            "origin_slot": 7,
             "target_id": 458,
             "target_slot": 5,
             "type": "INT"
@@ -2346,7 +2281,7 @@
           {
             "id": 703,
             "origin_id": -10,
-            "origin_slot": 7,
+            "origin_slot": 8,
             "target_id": 468,
             "target_slot": 2,
             "type": "BOOLEAN"
@@ -2354,7 +2289,7 @@
           {
             "id": 660,
             "origin_id": -10,
-            "origin_slot": 8,
+            "origin_slot": 9,
             "target_id": 456,
             "target_slot": 0,
             "type": "INT"
@@ -2362,7 +2297,7 @@
           {
             "id": 661,
             "origin_id": -10,
-            "origin_slot": 9,
+            "origin_slot": 10,
             "target_id": 456,
             "target_slot": 1,
             "type": "INT"
@@ -2370,7 +2305,7 @@
           {
             "id": 662,
             "origin_id": -10,
-            "origin_slot": 10,
+            "origin_slot": 11,
             "target_id": 458,
             "target_slot": 7,
             "type": "COMBO"
@@ -2378,7 +2313,7 @@
           {
             "id": 668,
             "origin_id": -10,
-            "origin_slot": 11,
+            "origin_slot": 12,
             "target_id": 458,
             "target_slot": 8,
             "type": "COMBO"
@@ -2386,7 +2321,7 @@
           {
             "id": 667,
             "origin_id": -10,
-            "origin_slot": 12,
+            "origin_slot": 13,
             "target_id": 458,
             "target_slot": 4,
             "type": "INT"
@@ -2394,7 +2329,7 @@
           {
             "id": 663,
             "origin_id": -10,
-            "origin_slot": 13,
+            "origin_slot": 14,
             "target_id": 451,
             "target_slot": 0,
             "type": "COMBO"
@@ -2402,7 +2337,7 @@
           {
             "id": 664,
             "origin_id": -10,
-            "origin_slot": 14,
+            "origin_slot": 15,
             "target_id": 453,
             "target_slot": 0,
             "type": "COMBO"
@@ -2410,7 +2345,7 @@
           {
             "id": 665,
             "origin_id": -10,
-            "origin_slot": 15,
+            "origin_slot": 16,
             "target_id": 454,
             "target_slot": 0,
             "type": "COMBO"
@@ -2418,7 +2353,7 @@
           {
             "id": 729,
             "origin_id": -10,
-            "origin_slot": 16,
+            "origin_slot": 17,
             "target_id": 469,
             "target_slot": 1,
             "type": "COMBO"
@@ -2426,7 +2361,7 @@
           {
             "id": 730,
             "origin_id": -10,
-            "origin_slot": 17,
+            "origin_slot": 18,
             "target_id": 469,
             "target_slot": 2,
             "type": "COMBO"
@@ -2434,7 +2369,7 @@
           {
             "id": 746,
             "origin_id": -10,
-            "origin_slot": 18,
+            "origin_slot": 19,
             "target_id": 477,
             "target_slot": 0,
             "type": "COMBO"
@@ -2450,7 +2385,7 @@
           {
             "id": 710,
             "origin_id": -10,
-            "origin_slot": 19,
+            "origin_slot": 20,
             "target_id": 474,
             "target_slot": 1,
             "type": "IMAGE"
@@ -2472,6 +2407,14 @@
             "type": "STRING"
           },
           {
+            "id": 727,
+            "origin_id": -10,
+            "origin_slot": 5,
+            "target_id": 474,
+            "target_slot": 4,
+            "type": "STRING"
+          },
+          {
             "id": 725,
             "origin_id": -10,
             "origin_slot": 0,
@@ -2482,7 +2425,7 @@
           {
             "id": 716,
             "origin_id": -10,
-            "origin_slot": 25,
+            "origin_slot": 26,
             "target_id": 474,
             "target_slot": 7,
             "type": "IMAGE"
@@ -2490,7 +2433,7 @@
           {
             "id": 717,
             "origin_id": -10,
-            "origin_slot": 26,
+            "origin_slot": 27,
             "target_id": 474,
             "target_slot": 8,
             "type": "IMAGE"
@@ -2498,7 +2441,7 @@
           {
             "id": 718,
             "origin_id": -10,
-            "origin_slot": 27,
+            "origin_slot": 28,
             "target_id": 474,
             "target_slot": 9,
             "type": "IMAGE"
@@ -2506,7 +2449,7 @@
           {
             "id": 719,
             "origin_id": -10,
-            "origin_slot": 28,
+            "origin_slot": 29,
             "target_id": 474,
             "target_slot": 10,
             "type": "IMAGE"
@@ -2514,7 +2457,7 @@
           {
             "id": 711,
             "origin_id": -10,
-            "origin_slot": 20,
+            "origin_slot": 21,
             "target_id": 474,
             "target_slot": 12,
             "type": "IMAGE"
@@ -2522,7 +2465,7 @@
           {
             "id": 712,
             "origin_id": -10,
-            "origin_slot": 21,
+            "origin_slot": 22,
             "target_id": 474,
             "target_slot": 13,
             "type": "IMAGE"
@@ -2530,7 +2473,7 @@
           {
             "id": 713,
             "origin_id": -10,
-            "origin_slot": 22,
+            "origin_slot": 23,
             "target_id": 474,
             "target_slot": 14,
             "type": "IMAGE"
@@ -2538,7 +2481,7 @@
           {
             "id": 714,
             "origin_id": -10,
-            "origin_slot": 23,
+            "origin_slot": 24,
             "target_id": 474,
             "target_slot": 15,
             "type": "IMAGE"
@@ -2546,7 +2489,7 @@
           {
             "id": 715,
             "origin_id": -10,
-            "origin_slot": 24,
+            "origin_slot": 25,
             "target_id": 474,
             "target_slot": 16,
             "type": "IMAGE"
@@ -2554,7 +2497,7 @@
           {
             "id": 750,
             "origin_id": -10,
-            "origin_slot": 19,
+            "origin_slot": 20,
             "target_id": 485,
             "target_slot": 0,
             "type": "IMAGE"
@@ -2562,7 +2505,7 @@
           {
             "id": 779,
             "origin_id": -10,
-            "origin_slot": 20,
+            "origin_slot": 21,
             "target_id": 485,
             "target_slot": 1,
             "type": "IMAGE"
@@ -2570,7 +2513,7 @@
           {
             "id": 780,
             "origin_id": -10,
-            "origin_slot": 21,
+            "origin_slot": 22,
             "target_id": 485,
             "target_slot": 2,
             "type": "IMAGE"
@@ -2578,7 +2521,7 @@
           {
             "id": 781,
             "origin_id": -10,
-            "origin_slot": 22,
+            "origin_slot": 23,
             "target_id": 485,
             "target_slot": 3,
             "type": "IMAGE"
@@ -2586,7 +2529,7 @@
           {
             "id": 782,
             "origin_id": -10,
-            "origin_slot": 23,
+            "origin_slot": 24,
             "target_id": 485,
             "target_slot": 4,
             "type": "IMAGE"
@@ -2594,7 +2537,7 @@
           {
             "id": 783,
             "origin_id": -10,
-            "origin_slot": 24,
+            "origin_slot": 25,
             "target_id": 485,
             "target_slot": 5,
             "type": "IMAGE"
@@ -2602,7 +2545,7 @@
           {
             "id": 784,
             "origin_id": -10,
-            "origin_slot": 25,
+            "origin_slot": 26,
             "target_id": 485,
             "target_slot": 6,
             "type": "IMAGE"
@@ -2610,7 +2553,7 @@
           {
             "id": 785,
             "origin_id": -10,
-            "origin_slot": 26,
+            "origin_slot": 27,
             "target_id": 485,
             "target_slot": 7,
             "type": "IMAGE"
@@ -2618,7 +2561,7 @@
           {
             "id": 786,
             "origin_id": -10,
-            "origin_slot": 27,
+            "origin_slot": 28,
             "target_id": 485,
             "target_slot": 8,
             "type": "IMAGE"
@@ -2626,7 +2569,7 @@
           {
             "id": 787,
             "origin_id": -10,
-            "origin_slot": 28,
+            "origin_slot": 29,
             "target_id": 485,
             "target_slot": 9,
             "type": "IMAGE"
@@ -2682,7 +2625,7 @@
           {
             "id": 804,
             "origin_id": -10,
-            "origin_slot": 12,
+            "origin_slot": 13,
             "target_id": 500,
             "target_slot": 7,
             "type": "INT"
@@ -2700,10 +2643,10 @@
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.77,
+      "scale": 0.6940244165782402,
       "offset": [
-        76,
-        68
+        973.3086639020673,
+        -1999.8825382096318
       ]
     }
   },

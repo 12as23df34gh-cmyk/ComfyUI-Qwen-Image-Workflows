@@ -1,5 +1,5 @@
 {
-  "id": "9035ce26-c1a9-4e3d-8738-8a1bed98b66e",
+  "id": "3f83ca3d-0fcf-4924-894a-5cbf5caa02e6",
   "revision": 0,
   "last_node_id": 507,
   "last_link_id": 908,
@@ -8,12 +8,12 @@
       "id": 470,
       "type": "LoadImage",
       "pos": [
-        64,
-        110
+        45,
+        85
       ],
       "size": [
-        322,
-        304
+        310,
+        455
       ],
       "flags": {},
       "order": 0,
@@ -33,7 +33,7 @@
           "links": null
         }
       ],
-      "title": "Фото человека",
+      "title": "1. Фото человека",
       "properties": {
         "Node name for S&R": "LoadImage"
       },
@@ -50,12 +50,12 @@
       "id": 502,
       "type": "PrimitiveStringMultiline",
       "pos": [
-        454,
-        110
+        410,
+        85
       ],
       "size": [
-        650,
-        350
+        380,
+        210
       ],
       "flags": {},
       "order": 1,
@@ -81,7 +81,7 @@
           ]
         }
       ],
-      "title": "Основной промпт",
+      "title": "2. Prompt",
       "properties": {
         "Node name for S&R": "PrimitiveStringMultiline"
       },
@@ -90,20 +90,64 @@
       ],
       "widgets_values_named": {
         "value": ""
+      }
+    },
+    {
+      "id": 503,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        410,
+        345
+      ],
+      "size": [
+        380,
+        158
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "значение",
+          "name": "value",
+          "type": "STRING",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "СТРОКА",
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            730
+          ]
+        }
+      ],
+      "title": "3. Negative Prompt",
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
       },
-      "color": "#244257",
-      "bgcolor": "#203443"
+      "widgets_values": [
+        "body reshaping, altered proportions, distorted anatomy, modified silhouette, changed pose, enlarged body parts, reduced body parts, unrealistic curves, plastic skin, excessive gloss, metallic reflections, artificial highlights, blurry skin, over-smoothed texture, waxy appearance, changed clothing, changed facial features, altered character design, unwanted details, color shifts, artifacts, deformation."
+      ],
+      "widgets_values_named": {
+        "value": "body reshaping, altered proportions, distorted anatomy, modified silhouette, changed pose, enlarged body parts, reduced body parts, unrealistic curves, plastic skin, excessive gloss, metallic reflections, artificial highlights, blurry skin, over-smoothed texture, waxy appearance, changed clothing, changed facial features, altered character design, unwanted details, color shifts, artifacts, deformation."
+      }
     },
     {
       "id": 459,
       "type": "bc1c967a-7f6a-4be9-a372-dad16e4f28e3",
       "pos": [
-        454,
-        634
+        410,
+        690
       ],
       "size": [
-        650,
-        710
+        410,
+        700
       ],
       "flags": {
         "collapsed": true
@@ -154,6 +198,14 @@
             "name": "max_length"
           },
           "link": null
+        },
+        {
+          "name": "negative_prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "negative_prompt"
+          },
+          "link": 730
         },
         {
           "name": "cfg",
@@ -356,7 +408,7 @@
           ]
         }
       ],
-      "title": "Qwen Image 2.1 · настройки",
+      "title": "Qwen Image 2.1",
       "properties": {
         "previewExposures": []
       },
@@ -366,6 +418,7 @@
         false,
         false,
         4096,
+        "enlarged chest, added chest volume, sculpted chest, padded or molded cups, push-up shaping, exaggerated curves, changed silhouette, distorted anatomy, hood, mask, face covering, low neckline, loose fit, matte fabric, changed face, changed pose, blur, watermark",
         2,
         16,
         false,
@@ -387,6 +440,7 @@
         "switch_1": false,
         "thinking": false,
         "max_length": 4096,
+        "negative_prompt": "enlarged chest, added chest volume, sculpted chest, padded or molded cups, push-up shaping, exaggerated curves, changed silhouette, distorted anatomy, hood, mask, face covering, low neckline, loose fit, matte fabric, changed face, changed pose, blur, watermark",
         "cfg": 2,
         "steps": 16,
         "switch": false,
@@ -407,12 +461,12 @@
       "id": 461,
       "type": "SaveImageAdvanced",
       "pos": [
-        1174,
-        110
+        845,
+        225
       ],
       "size": [
-        464,
-        560
+        350,
+        440
       ],
       "flags": {},
       "order": 6,
@@ -480,7 +534,7 @@
           "links": []
         }
       ],
-      "title": "Результат · PNG",
+      "title": "6. Результат",
       "properties": {},
       "widgets_values": [
         "Qwen_2.1_Clothes_Prompt_Restored",
@@ -501,12 +555,12 @@
       "id": 504,
       "type": "PrimitiveInt",
       "pos": [
-        454,
-        510
+        410,
+        550
       ],
       "size": [
-        319,
-        92
+        380,
+        87
       ],
       "flags": {},
       "order": 3,
@@ -549,11 +603,11 @@
       "id": 505,
       "type": "ImageScaleBy",
       "pos": [
-        454,
-        1424
+        845,
+        85
       ],
       "size": [
-        375,
+        350,
         95
       ],
       "flags": {},
@@ -627,6 +681,14 @@
       "STRING"
     ],
     [
+      730,
+      503,
+      0,
+      459,
+      5,
+      "STRING"
+    ],
+    [
       904,
       504,
       0,
@@ -647,38 +709,11 @@
       470,
       0,
       459,
-      19,
+      20,
       "IMAGE"
     ]
   ],
-  "groups": [
-    {
-      "id": 1,
-      "title": "1. Вход",
-      "bounding": [
-        40,
-        48,
-        370,
-        640
-      ],
-      "color": "#3d647c",
-      "font_size": 24,
-      "flags": {}
-    },
-    {
-      "id": 2,
-      "title": "2. Промпт и обработка",
-      "bounding": [
-        430,
-        48,
-        1234,
-        1517
-      ],
-      "color": "#405f72",
-      "font_size": 24,
-      "flags": {}
-    }
-  ],
+  "groups": [],
   "definitions": {
     "subgraphs": [
       {
@@ -774,6 +809,18 @@
             "pos": [
               -600.955078125,
               734
+            ]
+          },
+          {
+            "id": "d4c1377f-7fbc-4519-b83c-9a3b9c2de104",
+            "name": "negative_prompt",
+            "type": "STRING",
+            "linkIds": [
+              727
+            ],
+            "pos": [
+              -600.955078125,
+              754
             ]
           },
           {
@@ -1710,7 +1757,7 @@
                 "widget": {
                   "name": "negative_prompt"
                 },
-                "link": null
+                "link": 727
               },
               {
                 "localized_name": "resolution",
@@ -1830,12 +1877,12 @@
             },
             "widgets_values": [
               "",
-              "body reshaping, altered proportions, distorted anatomy, modified silhouette, changed pose, enlarged body parts, reduced body parts, unrealistic curves, plastic skin, excessive gloss, metallic reflections, artificial highlights, blurry skin, over-smoothed texture, waxy appearance, changed clothing, changed facial features, altered character design, unwanted details, color shifts, artifacts, deformation.",
+              "",
               1024
             ],
             "widgets_values_named": {
               "prompt": "",
-              "negative_prompt": "body reshaping, altered proportions, distorted anatomy, modified silhouette, changed pose, enlarged body parts, reduced body parts, unrealistic curves, plastic skin, excessive gloss, metallic reflections, artificial highlights, blurry skin, over-smoothed texture, waxy appearance, changed clothing, changed facial features, altered character design, unwanted details, color shifts, artifacts, deformation.",
+              "negative_prompt": "",
               "resolution": 1024
             }
           },
@@ -2571,7 +2618,7 @@
           {
             "id": 658,
             "origin_id": -10,
-            "origin_slot": 5,
+            "origin_slot": 6,
             "target_id": 458,
             "target_slot": 6,
             "type": "FLOAT"
@@ -2579,7 +2626,7 @@
           {
             "id": 659,
             "origin_id": -10,
-            "origin_slot": 6,
+            "origin_slot": 7,
             "target_id": 458,
             "target_slot": 5,
             "type": "INT"
@@ -2587,7 +2634,7 @@
           {
             "id": 703,
             "origin_id": -10,
-            "origin_slot": 7,
+            "origin_slot": 8,
             "target_id": 468,
             "target_slot": 2,
             "type": "BOOLEAN"
@@ -2595,7 +2642,7 @@
           {
             "id": 660,
             "origin_id": -10,
-            "origin_slot": 8,
+            "origin_slot": 9,
             "target_id": 456,
             "target_slot": 0,
             "type": "INT"
@@ -2603,7 +2650,7 @@
           {
             "id": 661,
             "origin_id": -10,
-            "origin_slot": 9,
+            "origin_slot": 10,
             "target_id": 456,
             "target_slot": 1,
             "type": "INT"
@@ -2611,7 +2658,7 @@
           {
             "id": 662,
             "origin_id": -10,
-            "origin_slot": 10,
+            "origin_slot": 11,
             "target_id": 458,
             "target_slot": 7,
             "type": "COMBO"
@@ -2619,7 +2666,7 @@
           {
             "id": 668,
             "origin_id": -10,
-            "origin_slot": 11,
+            "origin_slot": 12,
             "target_id": 458,
             "target_slot": 8,
             "type": "COMBO"
@@ -2627,7 +2674,7 @@
           {
             "id": 667,
             "origin_id": -10,
-            "origin_slot": 12,
+            "origin_slot": 13,
             "target_id": 458,
             "target_slot": 4,
             "type": "INT"
@@ -2635,7 +2682,7 @@
           {
             "id": 663,
             "origin_id": -10,
-            "origin_slot": 13,
+            "origin_slot": 14,
             "target_id": 451,
             "target_slot": 0,
             "type": "COMBO"
@@ -2643,7 +2690,7 @@
           {
             "id": 664,
             "origin_id": -10,
-            "origin_slot": 14,
+            "origin_slot": 15,
             "target_id": 453,
             "target_slot": 0,
             "type": "COMBO"
@@ -2651,7 +2698,7 @@
           {
             "id": 665,
             "origin_id": -10,
-            "origin_slot": 15,
+            "origin_slot": 16,
             "target_id": 454,
             "target_slot": 0,
             "type": "COMBO"
@@ -2659,7 +2706,7 @@
           {
             "id": 807,
             "origin_id": -10,
-            "origin_slot": 16,
+            "origin_slot": 17,
             "target_id": 469,
             "target_slot": 1,
             "type": "COMBO"
@@ -2667,7 +2714,7 @@
           {
             "id": 907,
             "origin_id": -10,
-            "origin_slot": 17,
+            "origin_slot": 18,
             "target_id": 469,
             "target_slot": 2,
             "type": "COMBO"
@@ -2675,7 +2722,7 @@
           {
             "id": 746,
             "origin_id": -10,
-            "origin_slot": 18,
+            "origin_slot": 19,
             "target_id": 477,
             "target_slot": 0,
             "type": "COMBO"
@@ -2691,7 +2738,7 @@
           {
             "id": 710,
             "origin_id": -10,
-            "origin_slot": 19,
+            "origin_slot": 20,
             "target_id": 474,
             "target_slot": 1,
             "type": "IMAGE"
@@ -2713,6 +2760,14 @@
             "type": "STRING"
           },
           {
+            "id": 727,
+            "origin_id": -10,
+            "origin_slot": 5,
+            "target_id": 474,
+            "target_slot": 4,
+            "type": "STRING"
+          },
+          {
             "id": 725,
             "origin_id": -10,
             "origin_slot": 0,
@@ -2723,7 +2778,7 @@
           {
             "id": 718,
             "origin_id": -10,
-            "origin_slot": 27,
+            "origin_slot": 28,
             "target_id": 474,
             "target_slot": 7,
             "type": "IMAGE"
@@ -2731,7 +2786,7 @@
           {
             "id": 719,
             "origin_id": -10,
-            "origin_slot": 28,
+            "origin_slot": 29,
             "target_id": 474,
             "target_slot": 8,
             "type": "IMAGE"
@@ -2739,7 +2794,7 @@
           {
             "id": 711,
             "origin_id": -10,
-            "origin_slot": 20,
+            "origin_slot": 21,
             "target_id": 474,
             "target_slot": 10,
             "type": "IMAGE"
@@ -2747,7 +2802,7 @@
           {
             "id": 712,
             "origin_id": -10,
-            "origin_slot": 21,
+            "origin_slot": 22,
             "target_id": 474,
             "target_slot": 11,
             "type": "IMAGE"
@@ -2755,7 +2810,7 @@
           {
             "id": 713,
             "origin_id": -10,
-            "origin_slot": 22,
+            "origin_slot": 23,
             "target_id": 474,
             "target_slot": 12,
             "type": "IMAGE"
@@ -2763,7 +2818,7 @@
           {
             "id": 714,
             "origin_id": -10,
-            "origin_slot": 23,
+            "origin_slot": 24,
             "target_id": 474,
             "target_slot": 13,
             "type": "IMAGE"
@@ -2771,7 +2826,7 @@
           {
             "id": 715,
             "origin_id": -10,
-            "origin_slot": 24,
+            "origin_slot": 25,
             "target_id": 474,
             "target_slot": 14,
             "type": "IMAGE"
@@ -2779,7 +2834,7 @@
           {
             "id": 716,
             "origin_id": -10,
-            "origin_slot": 25,
+            "origin_slot": 26,
             "target_id": 474,
             "target_slot": 15,
             "type": "IMAGE"
@@ -2787,7 +2842,7 @@
           {
             "id": 717,
             "origin_id": -10,
-            "origin_slot": 26,
+            "origin_slot": 27,
             "target_id": 474,
             "target_slot": 16,
             "type": "IMAGE"
@@ -2795,7 +2850,7 @@
           {
             "id": 750,
             "origin_id": -10,
-            "origin_slot": 19,
+            "origin_slot": 20,
             "target_id": 485,
             "target_slot": 0,
             "type": "IMAGE"
@@ -2803,7 +2858,7 @@
           {
             "id": 779,
             "origin_id": -10,
-            "origin_slot": 20,
+            "origin_slot": 21,
             "target_id": 485,
             "target_slot": 1,
             "type": "IMAGE"
@@ -2811,7 +2866,7 @@
           {
             "id": 780,
             "origin_id": -10,
-            "origin_slot": 21,
+            "origin_slot": 22,
             "target_id": 485,
             "target_slot": 2,
             "type": "IMAGE"
@@ -2819,7 +2874,7 @@
           {
             "id": 781,
             "origin_id": -10,
-            "origin_slot": 22,
+            "origin_slot": 23,
             "target_id": 485,
             "target_slot": 3,
             "type": "IMAGE"
@@ -2827,7 +2882,7 @@
           {
             "id": 782,
             "origin_id": -10,
-            "origin_slot": 23,
+            "origin_slot": 24,
             "target_id": 485,
             "target_slot": 4,
             "type": "IMAGE"
@@ -2835,7 +2890,7 @@
           {
             "id": 783,
             "origin_id": -10,
-            "origin_slot": 24,
+            "origin_slot": 25,
             "target_id": 485,
             "target_slot": 5,
             "type": "IMAGE"
@@ -2843,7 +2898,7 @@
           {
             "id": 784,
             "origin_id": -10,
-            "origin_slot": 25,
+            "origin_slot": 26,
             "target_id": 485,
             "target_slot": 6,
             "type": "IMAGE"
@@ -2851,7 +2906,7 @@
           {
             "id": 785,
             "origin_id": -10,
-            "origin_slot": 26,
+            "origin_slot": 27,
             "target_id": 485,
             "target_slot": 7,
             "type": "IMAGE"
@@ -2859,7 +2914,7 @@
           {
             "id": 786,
             "origin_id": -10,
-            "origin_slot": 27,
+            "origin_slot": 28,
             "target_id": 485,
             "target_slot": 8,
             "type": "IMAGE"
@@ -2867,7 +2922,7 @@
           {
             "id": 787,
             "origin_id": -10,
-            "origin_slot": 28,
+            "origin_slot": 29,
             "target_id": 485,
             "target_slot": 9,
             "type": "IMAGE"
@@ -2915,7 +2970,7 @@
           {
             "id": 804,
             "origin_id": -10,
-            "origin_slot": 12,
+            "origin_slot": 13,
             "target_id": 500,
             "target_slot": 13,
             "type": "INT"
@@ -2941,10 +2996,10 @@
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.77,
+      "scale": 1.0648000000000044,
       "offset": [
-        76,
-        68
+        629.3671693749376,
+        336.54694798670096
       ]
     }
   },

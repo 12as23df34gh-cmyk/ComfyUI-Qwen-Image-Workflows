@@ -1,0 +1,4950 @@
+{
+  "id": "452a3d5f-d918-40c4-9915-79cb4410eeb2",
+  "revision": 0,
+  "last_node_id": 395,
+  "last_link_id": 1473,
+  "nodes": [
+    {
+      "id": 338,
+      "type": "LoadImage",
+      "pos": [
+        0,
+        70
+      ],
+      "size": [
+        275,
+        350
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 13,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1467
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "",
+        "image"
+      ],
+      "widgets_values_named": {
+        "crop_region": {
+          "x": 0,
+          "y": 0,
+          "width": 1669,
+          "height": 2688
+        },
+        "x": 0,
+        "y": 0,
+        "width": 512,
+        "height": 512
+      },
+      "title": "Front photo"
+    },
+    {
+      "id": 342,
+      "type": "LoadImage",
+      "pos": [
+        320,
+        70
+      ],
+      "size": [
+        275,
+        350
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 15,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1468
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "",
+        "image"
+      ],
+      "widgets_values_named": {
+        "crop_region": {
+          "x": 3182,
+          "y": 0,
+          "width": 1476,
+          "height": 2688
+        },
+        "x": 0,
+        "y": 0,
+        "width": 512,
+        "height": 512
+      },
+      "title": "Back photo"
+    },
+    {
+      "id": 341,
+      "type": "LoadImage",
+      "pos": [
+        0,
+        490
+      ],
+      "size": [
+        275,
+        350
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 14,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1469
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "",
+        "image"
+      ],
+      "widgets_values_named": {
+        "crop_region": {
+          "x": 1652,
+          "y": 0,
+          "width": 1492,
+          "height": 2688
+        },
+        "x": 0,
+        "y": 0,
+        "width": 512,
+        "height": 512
+      },
+      "title": "Left photo"
+    },
+    {
+      "id": 345,
+      "type": "LoadImage",
+      "pos": [
+        320,
+        490
+      ],
+      "size": [
+        275,
+        350
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 16,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1470
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "",
+        "image"
+      ],
+      "widgets_values_named": {
+        "crop_region": {
+          "x": 4728,
+          "y": 0,
+          "width": 1608,
+          "height": 2688
+        },
+        "x": 0,
+        "y": 0,
+        "width": 512,
+        "height": 512
+      },
+      "title": "Right photo"
+    },
+    {
+      "id": 117,
+      "type": "VAELoader",
+      "pos": [
+        660,
+        70
+      ],
+      "size": [
+        305,
+        74
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            1471
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0",
+        "models": [
+          {
+            "name": "trellis_2_shape_vae_bf16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Pixal3D/resolve/main/vae/trellis_2_shape_vae_bf16.safetensors",
+            "directory": "vae"
+          }
+        ]
+      },
+      "widgets_values": [
+        "trellis_2_shape_vae_bf16.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "trellis_2_shape_vae_bf16.safetensors"
+      },
+      "color": "#322",
+      "bgcolor": "#533",
+      "title": "Shape VAE"
+    },
+    {
+      "id": 118,
+      "type": "VAELoader",
+      "pos": [
+        660,
+        185
+      ],
+      "size": [
+        305,
+        74
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            1472
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0",
+        "models": [
+          {
+            "name": "trellis_2_texture_vae_bf16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Pixal3D/resolve/main/vae/trellis_2_texture_vae_bf16.safetensors",
+            "directory": "vae"
+          }
+        ]
+      },
+      "widgets_values": [
+        "trellis_2_texture_vae_bf16.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "trellis_2_texture_vae_bf16.safetensors"
+      },
+      "color": "#322",
+      "bgcolor": "#533",
+      "title": "Texture VAE"
+    },
+    {
+      "id": 394,
+      "type": "03246025-0e35-4977-bcff-6ed4bd52c5a0",
+      "title": "Pixal3D HQ - 300K triangles / 2K textures",
+      "pos": [
+        660,
+        320
+      ],
+      "size": [
+        305,
+        300
+      ],
+      "flags": {},
+      "mode": 0,
+      "order": 6,
+      "inputs": [
+        {
+          "name": "front",
+          "label": "Front photo",
+          "type": "IMAGE",
+          "link": 1467
+        },
+        {
+          "name": "back",
+          "label": "Back photo",
+          "type": "IMAGE",
+          "link": 1468
+        },
+        {
+          "name": "left",
+          "label": "Left photo",
+          "type": "IMAGE",
+          "link": 1469
+        },
+        {
+          "name": "right",
+          "label": "Right photo",
+          "type": "IMAGE",
+          "link": 1470
+        },
+        {
+          "name": "shape_vae",
+          "label": "Shape VAE",
+          "type": "VAE",
+          "link": 1471
+        },
+        {
+          "name": "texture_vae",
+          "label": "Texture VAE",
+          "type": "VAE",
+          "link": 1472
+        }
+      ],
+      "outputs": [
+        {
+          "name": "model_3d",
+          "label": "GLB",
+          "type": "FILE_3D_GLB",
+          "links": [
+            1473
+          ]
+        }
+      ],
+      "properties": {
+        "proxyWidgets": [
+          [
+            "377",
+            "switch"
+          ],
+          [
+            "379",
+            "switch"
+          ],
+          [
+            "378",
+            "switch"
+          ],
+          [
+            "380",
+            "switch"
+          ]
+        ]
+      },
+      "widgets_values": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 372,
+      "type": "Save3DAdvanced",
+      "pos": [
+        1030,
+        70
+      ],
+      "size": [
+        410,
+        550
+      ],
+      "flags": {},
+      "order": 67,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model_3d",
+          "type": "FILE_3D_GLB,FILE_3D_GLTF,FILE_3D_FBX,FILE_3D_OBJ,FILE_3D_STL,FILE_3D_USDZ,FILE_3D",
+          "link": 1473
+        },
+        {
+          "name": "model_3d_info",
+          "shape": 7,
+          "type": "LOAD3D_MODEL_INFO",
+          "link": null
+        },
+        {
+          "name": "camera_info",
+          "shape": 7,
+          "type": "LOAD3D_CAMERA",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "model_3d",
+          "type": "FILE_3D",
+          "links": null
+        },
+        {
+          "name": "model_3d_info",
+          "type": "LOAD3D_MODEL_INFO",
+          "links": null
+        },
+        {
+          "name": "camera_info",
+          "type": "LOAD3D_CAMERA",
+          "links": null
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Camera Config": {
+          "cameraType": "perspective",
+          "fov": 35,
+          "state": {
+            "position": {
+              "x": 10,
+              "y": 10,
+              "z": 10.000000000000002
+            },
+            "target": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "zoom": 1,
+            "cameraType": "perspective",
+            "quaternion": {
+              "x": -0.2798481423331213,
+              "y": 0.3647051996310008,
+              "z": 0.11591689595929511,
+              "w": 0.8804762392171493
+            },
+            "fov": 35,
+            "aspect": 1,
+            "near": 0.01,
+            "far": 10000,
+            "frustum": {
+              "left": -5,
+              "right": 5,
+              "top": 5,
+              "bottom": -5
+            }
+          }
+        },
+        "Light Config": {
+          "intensity": 3,
+          "hdri": {
+            "enabled": false,
+            "hdriPath": "",
+            "showAsBackground": false,
+            "intensity": 1
+          }
+        },
+        "Scene Config": {
+          "showGrid": true,
+          "backgroundColor": "#282828",
+          "backgroundImage": "",
+          "backgroundRenderMode": "tiled",
+          "models": []
+        },
+        "Model Config": {
+          "upDirection": "original",
+          "materialMode": "original",
+          "showSkeleton": false,
+          "gizmo": {
+            "enabled": false,
+            "mode": "translate",
+            "position": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            }
+          }
+        }
+      },
+      "widgets_values": [
+        "3d/Codex-Pixal3D/Grinch-HQ",
+        "",
+        1024,
+        1024
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "3d/ComfyUI",
+        "viewport_state": "",
+        "width": 1024,
+        "height": 1024
+      },
+      "title": "3D result - viewport 1024 / GLB textures 2048"
+    },
+    {
+      "properties": {},
+      "id": 395,
+      "flags": {},
+      "widgets_values": [
+        "Export: up to 300,000 triangles. Texture maps: 2048 x 2048. The 1024 x 1024 values in the result node apply to the preview window only."
+      ],
+      "order": 8,
+      "size": [
+        305,
+        124
+      ],
+      "title": "HQ settings",
+      "pos": [
+        660,
+        655
+      ],
+      "mode": 0,
+      "type": "Note",
+      "outputs": [],
+      "inputs": []
+    }
+  ],
+  "links": [
+    [
+      1467,
+      338,
+      0,
+      394,
+      0,
+      "IMAGE"
+    ],
+    [
+      1468,
+      342,
+      0,
+      394,
+      1,
+      "IMAGE"
+    ],
+    [
+      1469,
+      341,
+      0,
+      394,
+      2,
+      "IMAGE"
+    ],
+    [
+      1470,
+      345,
+      0,
+      394,
+      3,
+      "IMAGE"
+    ],
+    [
+      1471,
+      117,
+      0,
+      394,
+      4,
+      "VAE"
+    ],
+    [
+      1472,
+      118,
+      0,
+      394,
+      5,
+      "VAE"
+    ],
+    [
+      1473,
+      394,
+      0,
+      372,
+      0,
+      "FILE_3D_GLB"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.7,
+      "offset": [
+        55,
+        60
+      ]
+    },
+    "workflowRendererVersion": "LG",
+    "linkPresentation": {
+      "1467": {
+        "hidden": true
+      },
+      "1468": {
+        "hidden": true
+      },
+      "1469": {
+        "hidden": true
+      },
+      "1470": {
+        "hidden": true
+      },
+      "1471": {
+        "hidden": true
+      },
+      "1472": {
+        "hidden": true
+      },
+      "1473": {
+        "hidden": true
+      }
+    }
+  },
+  "version": 0.4,
+  "definitions": {
+    "subgraphs": [
+      {
+        "id": "03246025-0e35-4977-bcff-6ed4bd52c5a0",
+        "version": 1,
+        "revision": 0,
+        "config": {},
+        "state": {
+          "lastGroupId": 0,
+          "lastNodeId": 394,
+          "lastLinkId": 1473,
+          "lastRerouteId": 0
+        },
+        "name": "Pixal3D",
+        "category": "3d",
+        "description": "Texured GLB from one to four photographs.",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            -3910,
+            255,
+            160,
+            205
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            4045,
+            325,
+            135,
+            55
+          ]
+        },
+        "inputs": [
+          {
+            "id": "5ccd89e9-bf92-4ab7-88a8-5bff8ffc4678",
+            "name": "front",
+            "label": "Front photo",
+            "type": "IMAGE",
+            "linkIds": [
+              1447,
+              1448
+            ],
+            "pos": [
+              -3770,
+              280
+            ]
+          },
+          {
+            "id": "b50d603c-5b85-4a7f-ab72-d4b05ab27cd8",
+            "name": "back",
+            "label": "Back photo",
+            "type": "IMAGE",
+            "linkIds": [
+              1457,
+              1458
+            ],
+            "pos": [
+              -3770,
+              306
+            ]
+          },
+          {
+            "id": "4c1a83ec-5c70-4a6e-802a-98e33e4602ac",
+            "name": "left",
+            "label": "Left photo",
+            "type": "IMAGE",
+            "linkIds": [
+              1452,
+              1453
+            ],
+            "pos": [
+              -3770,
+              332
+            ]
+          },
+          {
+            "id": "03ba3517-2a12-4439-8ed8-fad8411c7a76",
+            "name": "right",
+            "label": "Right photo",
+            "type": "IMAGE",
+            "linkIds": [
+              1462,
+              1463
+            ],
+            "pos": [
+              -3770,
+              358
+            ]
+          },
+          {
+            "id": "d74128ea-7569-437d-9e09-7f094f0e8330",
+            "name": "shape_vae",
+            "label": "Shape VAE",
+            "type": "VAE",
+            "linkIds": [
+              1253,
+              1265,
+              1266
+            ],
+            "pos": [
+              -3770,
+              384
+            ]
+          },
+          {
+            "id": "93dd068a-13f6-4b21-bf1d-f437abbdb00c",
+            "name": "texture_vae",
+            "label": "Texture VAE",
+            "type": "VAE",
+            "linkIds": [
+              632
+            ],
+            "pos": [
+              -3770,
+              410
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "1761673e-e77c-420f-bf8f-7811d38134aa",
+            "name": "model_3d",
+            "label": "GLB",
+            "type": "FILE_3D_GLB",
+            "linkIds": [
+              1442
+            ],
+            "pos": [
+              4070,
+              350
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 91,
+            "type": "Trellis2ShapeStage",
+            "pos": [
+              -570,
+              1470
+            ],
+            "size": [
+              270,
+              100
+            ],
+            "flags": {},
+            "order": 36,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 1307
+              },
+              {
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 1308
+              },
+              {
+                "name": "voxel",
+                "type": "VOXEL",
+                "link": 636
+              }
+            ],
+            "outputs": [
+              {
+                "name": "positive",
+                "type": "CONDITIONING",
+                "links": [
+                  539,
+                  564
+                ]
+              },
+              {
+                "name": "negative",
+                "type": "CONDITIONING",
+                "links": [
+                  540,
+                  565
+                ]
+              },
+              {
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  541
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "Trellis2ShapeStage",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            }
+          },
+          {
+            "id": 93,
+            "type": "VaeDecodeTextureTrellis",
+            "pos": [
+              1230,
+              1330
+            ],
+            "size": [
+              230,
+              100
+            ],
+            "flags": {},
+            "order": 47,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "samples",
+                "type": "LATENT",
+                "link": 556
+              },
+              {
+                "name": "vae",
+                "type": "VAE",
+                "link": 632
+              },
+              {
+                "name": "shape_subdivides",
+                "type": "SHAPE_SUBDIVIDES",
+                "link": 558
+              }
+            ],
+            "outputs": [
+              {
+                "name": "voxel_colors",
+                "type": "VOXEL",
+                "links": [
+                  725,
+                  1110
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "VaeDecodeTextureTrellis",
+              "cnr_id": "comfy-core",
+              "ver": "0.21.1"
+            }
+          },
+          {
+            "id": 15,
+            "type": "CLIPVisionLoader",
+            "pos": [
+              -1530,
+              1090
+            ],
+            "size": [
+              470,
+              90
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "name": "CLIP_VISION",
+                "type": "CLIP_VISION",
+                "links": [
+                  1304
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "CLIPVisionLoader",
+              "cnr_id": "comfy-core",
+              "ver": "0.21.1",
+              "models": [
+                {
+                  "name": "dino_v3_L_naf_fp32.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/Pixal3D/resolve/main/clip_vision/dino_v3_L_naf_fp32.safetensors",
+                  "directory": "clip_vision"
+                }
+              ]
+            },
+            "widgets_values": [
+              "dino_v3_L_naf_fp32.safetensors"
+            ],
+            "widgets_values_named": {
+              "clip_name": "dino_v3_L_naf_fp32.safetensors"
+            },
+            "color": "#322",
+            "bgcolor": "#533"
+          },
+          {
+            "id": 202,
+            "type": "GetMeshInfo",
+            "pos": [
+              1580,
+              370
+            ],
+            "size": [
+              250,
+              150
+            ],
+            "flags": {},
+            "order": 44,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "link": 906
+              }
+            ],
+            "outputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "links": [
+                  1070
+                ]
+              },
+              {
+                "name": "info",
+                "type": "STRING",
+                "links": null
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "GetMeshInfo",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            }
+          },
+          {
+            "id": 12,
+            "type": "KSampler",
+            "pos": [
+              900,
+              1330
+            ],
+            "size": [
+              290,
+              300
+            ],
+            "flags": {},
+            "order": 45,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "model",
+                "type": "MODEL",
+                "link": 1303
+              },
+              {
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 585
+              },
+              {
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 586
+              },
+              {
+                "name": "latent_image",
+                "type": "LATENT",
+                "link": 587
+              }
+            ],
+            "outputs": [
+              {
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  556
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "KSampler (1024)",
+              "cnr_id": "comfy-core",
+              "ver": "0.17.0"
+            },
+            "widgets_values": [
+              43,
+              "fixed",
+              12,
+              1,
+              "euler",
+              "normal",
+              1
+            ],
+            "widgets_values_named": {
+              "seed": 43,
+              "control_after_generate": "fixed",
+              "steps": 12,
+              "cfg": 1,
+              "sampler_name": "euler",
+              "scheduler": "normal",
+              "denoise": 1
+            }
+          },
+          {
+            "id": 210,
+            "type": "ApplyTextureToMesh",
+            "pos": [
+              3380,
+              1060
+            ],
+            "size": [
+              250,
+              170
+            ],
+            "flags": {},
+            "order": 64,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "link": 935
+              },
+              {
+                "name": "base_color",
+                "type": "IMAGE",
+                "link": 1270
+              },
+              {
+                "name": "metallic",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 1271
+              },
+              {
+                "name": "roughness",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 1272
+              },
+              {
+                "name": "occlusion",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 1268
+              },
+              {
+                "name": "normal_map",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 1269
+              }
+            ],
+            "outputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "links": [
+                  1130
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ApplyTextureToMesh",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            }
+          },
+          {
+            "id": 147,
+            "type": "BakeTextureFromVoxel",
+            "pos": [
+              2160,
+              1190
+            ],
+            "size": [
+              230,
+              130
+            ],
+            "flags": {},
+            "order": 52,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "link": 900
+              },
+              {
+                "name": "voxel_colors",
+                "type": "VOXEL",
+                "link": 725
+              },
+              {
+                "name": "reference_mesh",
+                "shape": 7,
+                "type": "MESH",
+                "link": 1167
+              },
+              {
+                "name": "texture_size",
+                "type": "INT",
+                "widget": {
+                  "name": "texture_size"
+                },
+                "link": 1186
+              }
+            ],
+            "outputs": [
+              {
+                "name": "base_color",
+                "type": "IMAGE",
+                "links": [
+                  1270
+                ]
+              },
+              {
+                "name": "metallic",
+                "type": "IMAGE",
+                "links": [
+                  1271
+                ]
+              },
+              {
+                "name": "roughness",
+                "type": "IMAGE",
+                "links": [
+                  1272
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "BakeTextureFromVoxel",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              2048
+            ],
+            "widgets_values_named": {
+              "texture_size": 2048
+            }
+          },
+          {
+            "id": 288,
+            "type": "PrimitiveInt",
+            "pos": [
+              1550,
+              1070
+            ],
+            "size": [
+              240,
+              90
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  1186,
+                  1185
+                ]
+              }
+            ],
+            "title": "Texture Resolution",
+            "properties": {
+              "Node name for S&R": "PrimitiveInt",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              2048,
+              "fixed"
+            ],
+            "widgets_values_named": {
+              "value": 4096,
+              "fixed": "fixed"
+            }
+          },
+          {
+            "id": 238,
+            "type": "MeshSmoothNormals",
+            "pos": [
+              2720,
+              370
+            ],
+            "size": [
+              270,
+              90
+            ],
+            "flags": {},
+            "order": 49,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "link": 1060
+              }
+            ],
+            "outputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "links": [
+                  1061,
+                  1199
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "MeshSmoothNormals",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              180
+            ],
+            "widgets_values_named": {
+              "crease_angle": 180
+            }
+          },
+          {
+            "id": 18,
+            "type": "KSampler",
+            "pos": [
+              -230,
+              1330
+            ],
+            "size": [
+              310,
+              290
+            ],
+            "flags": {},
+            "order": 38,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "model",
+                "type": "MODEL",
+                "link": 966
+              },
+              {
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 539
+              },
+              {
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 540
+              },
+              {
+                "name": "latent_image",
+                "type": "LATENT",
+                "link": 541
+              }
+            ],
+            "outputs": [
+              {
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  566
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "KSampler (512)",
+              "cnr_id": "comfy-core",
+              "ver": "0.17.0"
+            },
+            "widgets_values": [
+              42,
+              "fixed",
+              20,
+              7.5,
+              "euler",
+              "normal",
+              1
+            ],
+            "widgets_values_named": {
+              "seed": 42,
+              "control_after_generate": "fixed",
+              "steps": 20,
+              "cfg": 7.5,
+              "sampler_name": "euler",
+              "scheduler": "normal",
+              "denoise": 1
+            }
+          },
+          {
+            "id": 252,
+            "type": "PaintMesh",
+            "pos": [
+              3110,
+              360
+            ],
+            "size": [
+              230,
+              80
+            ],
+            "flags": {},
+            "order": 51,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "link": 1199
+              },
+              {
+                "name": "voxel_colors",
+                "type": "VOXEL",
+                "link": 1110
+              }
+            ],
+            "outputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "links": [
+                  1174
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "PaintMesh",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            }
+          },
+          {
+            "id": 279,
+            "type": "CFGOverride",
+            "pos": [
+              -870,
+              1330
+            ],
+            "size": [
+              270,
+              150
+            ],
+            "flags": {},
+            "order": 12,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "model",
+                "type": "MODEL",
+                "link": 1302
+              }
+            ],
+            "outputs": [
+              {
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  1164
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "CFGOverride",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              1,
+              0.769,
+              1
+            ],
+            "widgets_values_named": {
+              "cfg": 1,
+              "start_percent": 0.769,
+              "end_percent": 1
+            }
+          },
+          {
+            "id": 126,
+            "type": "RescaleCFG",
+            "pos": [
+              -570,
+              1330
+            ],
+            "size": [
+              270,
+              90
+            ],
+            "flags": {},
+            "order": 18,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "model",
+                "type": "MODEL",
+                "link": 1164
+              }
+            ],
+            "outputs": [
+              {
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  966,
+                  1108
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "RescaleCFG",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              0.5
+            ],
+            "widgets_values_named": {
+              "multiplier": 0.5
+            }
+          },
+          {
+            "id": 192,
+            "type": "RemoveBackground",
+            "pos": [
+              -2580,
+              370
+            ],
+            "size": [
+              230,
+              80
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 19,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "bg_removal_model",
+                "type": "BACKGROUND_REMOVAL",
+                "link": 887
+              },
+              {
+                "name": "image",
+                "type": "IMAGE",
+                "link": 1385
+              }
+            ],
+            "outputs": [
+              {
+                "name": "mask",
+                "type": "MASK",
+                "links": [
+                  1369
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "RemoveBackground",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            }
+          },
+          {
+            "id": 119,
+            "type": "VaeDecodeStructureTrellis2",
+            "pos": [
+              20,
+              650
+            ],
+            "size": [
+              260,
+              110
+            ],
+            "flags": {},
+            "order": 34,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "samples",
+                "type": "LATENT",
+                "link": 633
+              },
+              {
+                "name": "vae",
+                "type": "VAE",
+                "link": 1253
+              }
+            ],
+            "outputs": [
+              {
+                "name": "voxel",
+                "type": "VOXEL",
+                "links": [
+                  635,
+                  636
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "VaeDecodeStructureTrellis2",
+              "cnr_id": "comfy-core",
+              "ver": "0.17.0"
+            },
+            "widgets_values": [
+              "32"
+            ],
+            "widgets_values_named": {
+              "resolution": "32"
+            }
+          },
+          {
+            "id": 4,
+            "type": "VoxelToMesh",
+            "pos": [
+              320,
+              650
+            ],
+            "size": [
+              260,
+              120
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 35,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "voxel",
+                "type": "VOXEL",
+                "link": 635
+              }
+            ],
+            "outputs": [
+              {
+                "name": "MESH",
+                "type": "MESH",
+                "links": [
+                  1096
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "VoxelToMesh",
+              "cnr_id": "comfy-core",
+              "ver": "0.17.0"
+            },
+            "widgets_values": [
+              "basic",
+              0.6
+            ],
+            "widgets_values_named": {
+              "algorithm": "basic",
+              "threshold": 0.6
+            }
+          },
+          {
+            "id": 247,
+            "type": "MeshToFile3D",
+            "pos": [
+              340,
+              830
+            ],
+            "size": [
+              230,
+              60
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 37,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "link": 1096
+              }
+            ],
+            "outputs": [
+              {
+                "name": "model_3d",
+                "type": "FILE_3D_GLB",
+                "links": null
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "MeshToFile3D",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            }
+          },
+          {
+            "id": 3,
+            "type": "KSampler",
+            "pos": [
+              -310,
+              820
+            ],
+            "size": [
+              250,
+              290
+            ],
+            "flags": {},
+            "order": 33,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "model",
+                "type": "MODEL",
+                "link": 962
+              },
+              {
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 1305
+              },
+              {
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 1306
+              },
+              {
+                "name": "latent_image",
+                "type": "LATENT",
+                "link": 509
+              }
+            ],
+            "outputs": [
+              {
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  633
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "KSampler",
+              "cnr_id": "comfy-core",
+              "ver": "0.17.0"
+            },
+            "widgets_values": [
+              56,
+              "fixed",
+              12,
+              7.5,
+              "euler",
+              "normal",
+              1
+            ],
+            "widgets_values_named": {
+              "seed": 56,
+              "control_after_generate": "fixed",
+              "steps": 12,
+              "cfg": 7.5,
+              "sampler_name": "euler",
+              "scheduler": "normal",
+              "denoise": 1
+            }
+          },
+          {
+            "id": 125,
+            "type": "RescaleCFG",
+            "pos": [
+              -590,
+              650
+            ],
+            "size": [
+              250,
+              90
+            ],
+            "flags": {},
+            "order": 17,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "model",
+                "type": "MODEL",
+                "link": 904
+              }
+            ],
+            "outputs": [
+              {
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  976
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "RescaleCFG",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              0.7
+            ],
+            "widgets_values_named": {
+              "multiplier": 0.7
+            }
+          },
+          {
+            "id": 199,
+            "type": "CFGOverride",
+            "pos": [
+              -870,
+              650
+            ],
+            "size": [
+              260,
+              150
+            ],
+            "flags": {},
+            "order": 11,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "model",
+                "type": "MODEL",
+                "link": 1301
+              }
+            ],
+            "outputs": [
+              {
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  904
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "CFGOverride",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              1,
+              0.667,
+              1
+            ],
+            "widgets_values_named": {
+              "cfg": 1,
+              "start_percent": 0.667,
+              "end_percent": 1
+            }
+          },
+          {
+            "id": 108,
+            "type": "ModelSamplingSD3",
+            "pos": [
+              -300,
+              650
+            ],
+            "size": [
+              250,
+              90
+            ],
+            "flags": {},
+            "order": 23,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "model",
+                "type": "MODEL",
+                "link": 976
+              }
+            ],
+            "outputs": [
+              {
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  962
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ModelSamplingSD3",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              5
+            ],
+            "widgets_values_named": {
+              "shift": 5
+            }
+          },
+          {
+            "id": 250,
+            "type": "Note",
+            "pos": [
+              -860,
+              850
+            ],
+            "size": [
+              250,
+              130
+            ],
+            "flags": {},
+            "order": 3,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [],
+            "title": "Note: CFG",
+            "properties": {},
+            "widgets_values": [
+              "CFG override and rescaleCFG are to match the original default pipeline behaviour"
+            ],
+            "widgets_values_named": {
+              "text": "CFG override and rescaleCFG are to match the original default pipeline behaviour"
+            },
+            "color": "#222",
+            "bgcolor": "#000"
+          },
+          {
+            "id": 94,
+            "type": "Trellis2UpsampleStage",
+            "pos": [
+              -230,
+              1670
+            ],
+            "size": [
+              300,
+              150
+            ],
+            "flags": {},
+            "order": 40,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 564
+              },
+              {
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 565
+              },
+              {
+                "name": "shape_latent",
+                "type": "LATENT",
+                "link": 566
+              },
+              {
+                "name": "vae",
+                "type": "VAE",
+                "link": 1265
+              }
+            ],
+            "outputs": [
+              {
+                "name": "positive",
+                "type": "CONDITIONING",
+                "links": [
+                  567,
+                  582
+                ]
+              },
+              {
+                "name": "negative",
+                "type": "CONDITIONING",
+                "links": [
+                  568,
+                  583
+                ]
+              },
+              {
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  569
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "Trellis2UpsampleStage",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              1280
+            ],
+            "widgets_values_named": {
+              "target_resolution": 1536
+            }
+          },
+          {
+            "id": 233,
+            "type": "BakeAmbientOcclusion",
+            "pos": [
+              2430,
+              1730
+            ],
+            "size": [
+              230,
+              220
+            ],
+            "flags": {},
+            "order": 54,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "low_poly",
+                "type": "MESH",
+                "link": 1069
+              },
+              {
+                "name": "high_poly",
+                "type": "MESH",
+                "link": 1273
+              }
+            ],
+            "outputs": [
+              {
+                "name": "occlusion",
+                "type": "IMAGE",
+                "links": [
+                  1268
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "BakeAmbientOcclusion",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              2048,
+              64,
+              0.71,
+              1,
+              0.01
+            ],
+            "widgets_values_named": {
+              "resolution": 1024,
+              "samples": 64,
+              "max_distance": 0.71,
+              "strength": 1,
+              "bias": 0.01
+            }
+          },
+          {
+            "id": 224,
+            "type": "BakeNormalMapFromMesh",
+            "pos": [
+              2430,
+              2060
+            ],
+            "size": [
+              240,
+              170
+            ],
+            "flags": {},
+            "order": 53,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "low_poly",
+                "type": "MESH",
+                "link": 1066
+              },
+              {
+                "name": "high_poly",
+                "type": "MESH",
+                "link": 1274
+              }
+            ],
+            "outputs": [
+              {
+                "name": "normal_map",
+                "type": "IMAGE",
+                "links": [
+                  1269
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "BakeNormalMapFromMesh",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              2048,
+              0.05,
+              true
+            ],
+            "widgets_values_named": {
+              "resolution": 2048,
+              "cage_distance": 0.05,
+              "ignore_backfaces": true
+            }
+          },
+          {
+            "id": 241,
+            "type": "RemeshMesh",
+            "pos": [
+              1870,
+              370
+            ],
+            "size": [
+              390,
+              274
+            ],
+            "flags": {},
+            "order": 46,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "link": 1070
+              }
+            ],
+            "outputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "links": [
+                  1273,
+                  1274,
+                  1071
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "RemeshMesh",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              448,
+              "solid",
+              20,
+              false,
+              1,
+              0.25,
+              false,
+              3,
+              0.01,
+              20000000
+            ],
+            "widgets_values_named": {
+              "resolution": 768,
+              "sign_mode": "solid",
+              "sign_mode.fill": 20,
+              "sign_mode.qef": false,
+              "band": 1,
+              "project_back": 0,
+              "fix_poles": false,
+              "smooth_iters": 20,
+              "drop_small_components": 0.01,
+              "precluster_max_verts": 20000000
+            }
+          },
+          {
+            "id": 186,
+            "type": "DecimateMesh",
+            "pos": [
+              2290,
+              370
+            ],
+            "size": [
+              390,
+              90
+            ],
+            "flags": {},
+            "order": 48,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "link": 1071
+              }
+            ],
+            "outputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "links": [
+                  1060
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "DecimateMesh",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              300000,
+              "midpoint"
+            ],
+            "widgets_values_named": {
+              "target_face_count": 700000,
+              "placement_mode": "midpoint"
+            }
+          },
+          {
+            "id": 196,
+            "type": "UnwrapMesh",
+            "pos": [
+              1840,
+              1060
+            ],
+            "size": [
+              260,
+              240
+            ],
+            "flags": {},
+            "order": 50,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "link": 1061
+              },
+              {
+                "name": "resolution",
+                "type": "INT",
+                "widget": {
+                  "name": "resolution"
+                },
+                "link": 1185
+              }
+            ],
+            "outputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "links": [
+                  900,
+                  935,
+                  1066,
+                  1069
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "UnwrapMesh",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              "pec",
+              2048,
+              1,
+              0.0002
+            ],
+            "widgets_values_named": {
+              "segmenter": "pec",
+              "resolution": 2048,
+              "padding": 1,
+              "weld_distance": 0.0002
+            }
+          },
+          {
+            "id": 193,
+            "type": "LoadBackgroundRemovalModel",
+            "pos": [
+              -2870,
+              180
+            ],
+            "size": [
+              330,
+              90
+            ],
+            "flags": {},
+            "order": 5,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "name": "bg_model",
+                "type": "BACKGROUND_REMOVAL",
+                "links": [
+                  887,
+                  1372,
+                  1376,
+                  1384
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "LoadBackgroundRemovalModel",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0",
+              "models": [
+                {
+                  "name": "birefnet.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/BiRefNet/resolve/main/background_removal/birefnet.safetensors",
+                  "directory": "background_removal"
+                }
+              ]
+            },
+            "widgets_values": [
+              "birefnet.safetensors"
+            ],
+            "widgets_values_named": {
+              "bg_removal_name": "birefnet.safetensors"
+            },
+            "color": "#322",
+            "bgcolor": "#533"
+          },
+          {
+            "id": 92,
+            "type": "VaeDecodeShapeTrellis",
+            "pos": [
+              230,
+              1700
+            ],
+            "size": [
+              270,
+              80
+            ],
+            "flags": {},
+            "order": 42,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "samples",
+                "type": "LATENT",
+                "link": 551
+              },
+              {
+                "name": "vae",
+                "type": "VAE",
+                "link": 1266
+              }
+            ],
+            "outputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "links": [
+                  906,
+                  1167
+                ]
+              },
+              {
+                "name": "shape_subdivides",
+                "type": "SHAPE_SUBDIVIDES",
+                "links": [
+                  558
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "VaeDecodeShapeTrellis",
+              "cnr_id": "comfy-core",
+              "ver": "0.17.0"
+            }
+          },
+          {
+            "id": 98,
+            "type": "Trellis2TextureStage",
+            "pos": [
+              630,
+              1330
+            ],
+            "size": [
+              230,
+              100
+            ],
+            "flags": {},
+            "order": 43,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 582
+              },
+              {
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 583
+              },
+              {
+                "name": "shape_latent",
+                "type": "LATENT",
+                "link": 584
+              }
+            ],
+            "outputs": [
+              {
+                "name": "positive",
+                "type": "CONDITIONING",
+                "links": [
+                  585
+                ]
+              },
+              {
+                "name": "negative",
+                "type": "CONDITIONING",
+                "links": [
+                  586
+                ]
+              },
+              {
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  587
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "Trellis2TextureStage",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            }
+          },
+          {
+            "id": 282,
+            "type": "MeshToFile3D",
+            "pos": [
+              3110,
+              490
+            ],
+            "size": [
+              230,
+              60
+            ],
+            "flags": {},
+            "order": 56,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "link": 1174
+              }
+            ],
+            "outputs": [
+              {
+                "name": "model_3d",
+                "type": "FILE_3D_GLB",
+                "links": null
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "MeshToFile3D",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            }
+          },
+          {
+            "id": 260,
+            "type": "MeshSmoothNormals",
+            "pos": [
+              3660,
+              1060
+            ],
+            "size": [
+              270,
+              90
+            ],
+            "flags": {},
+            "order": 65,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "link": 1130
+              }
+            ],
+            "outputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "links": [
+                  1176
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "MeshSmoothNormals",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              180
+            ],
+            "widgets_values_named": {
+              "crease_angle": 180
+            }
+          },
+          {
+            "id": 285,
+            "type": "MeshToFile3D",
+            "pos": [
+              3700,
+              1200
+            ],
+            "size": [
+              230,
+              60
+            ],
+            "flags": {},
+            "order": 66,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "mesh",
+                "type": "MESH",
+                "link": 1176
+              }
+            ],
+            "outputs": [
+              {
+                "name": "model_3d",
+                "type": "FILE_3D_GLB",
+                "links": [
+                  1442
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "MeshToFile3D",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            }
+          },
+          {
+            "id": 87,
+            "type": "EmptyTrellis2LatentStructure",
+            "pos": [
+              -590,
+              880
+            ],
+            "size": [
+              250,
+              90
+            ],
+            "flags": {},
+            "order": 6,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  509
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "EmptyTrellis2LatentStructure",
+              "cnr_id": "comfy-core",
+              "ver": "0.21.1"
+            },
+            "widgets_values": [
+              1
+            ],
+            "widgets_values_named": {
+              "batch_size": 1
+            }
+          },
+          {
+            "id": 23,
+            "type": "KSampler",
+            "pos": [
+              220,
+              1330
+            ],
+            "size": [
+              290,
+              290
+            ],
+            "flags": {},
+            "order": 41,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "model",
+                "type": "MODEL",
+                "link": 1108
+              },
+              {
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 567
+              },
+              {
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 568
+              },
+              {
+                "name": "latent_image",
+                "type": "LATENT",
+                "link": 569
+              }
+            ],
+            "outputs": [
+              {
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  551,
+                  584
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "KSampler (1024)",
+              "cnr_id": "comfy-core",
+              "ver": "0.17.0"
+            },
+            "widgets_values": [
+              42,
+              "fixed",
+              12,
+              7.5,
+              "euler",
+              "simple",
+              1
+            ],
+            "widgets_values_named": {
+              "seed": 42,
+              "control_after_generate": "fixed",
+              "steps": 12,
+              "cfg": 7.5,
+              "sampler_name": "euler",
+              "scheduler": "simple",
+              "denoise": 1
+            }
+          },
+          {
+            "id": 312,
+            "type": "ImageCropToMask",
+            "pos": [
+              -2330,
+              370
+            ],
+            "size": [
+              290,
+              230
+            ],
+            "flags": {},
+            "order": 24,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "images",
+                "type": "IMAGE",
+                "link": 1387
+              },
+              {
+                "name": "masks",
+                "type": "MASK",
+                "link": 1369
+              }
+            ],
+            "outputs": [
+              {
+                "name": "images",
+                "type": "IMAGE",
+                "links": [
+                  1443
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ImageCropToMask",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              1024,
+              1024,
+              1.1,
+              0,
+              "#000000"
+            ],
+            "widgets_values_named": {
+              "width": 1024,
+              "height": 1024,
+              "pad_factor": 1.1,
+              "grow_mask": 0,
+              "background": "#000000"
+            }
+          },
+          {
+            "id": 319,
+            "type": "UNETLoader",
+            "pos": [
+              -1530,
+              660
+            ],
+            "size": [
+              470,
+              110
+            ],
+            "flags": {},
+            "order": 7,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  1301,
+                  1302,
+                  1303
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "UNETLoader",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0",
+              "models": [
+                {
+                  "name": "pixal3d_multiview_int8_convrot.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/Pixal3D/resolve/main/diffusion_models/pixal3d_multiview_int8_convrot.safetensors",
+                  "directory": "diffusion_models"
+                }
+              ]
+            },
+            "widgets_values": [
+              "pixal3d_multiview_int8_convrot.safetensors",
+              "default"
+            ],
+            "widgets_values_named": {
+              "unet_name": "pixal3d_multiview_int8_convrot.safetensors",
+              "weight_dtype": "default"
+            },
+            "color": "#322",
+            "bgcolor": "#533"
+          },
+          {
+            "id": 324,
+            "type": "Pixal3DMultiViewConditioning",
+            "pos": [
+              -1410,
+              1340
+            ],
+            "size": [
+              310,
+              170
+            ],
+            "flags": {},
+            "order": 32,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "clip_vision_model",
+                "type": "CLIP_VISION",
+                "link": 1304
+              },
+              {
+                "name": "front",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 1389
+              },
+              {
+                "name": "left",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 1435
+              },
+              {
+                "name": "back",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 1399
+              },
+              {
+                "name": "right",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 1436
+              }
+            ],
+            "outputs": [
+              {
+                "name": "positive",
+                "type": "CONDITIONING",
+                "links": [
+                  1305,
+                  1307
+                ]
+              },
+              {
+                "name": "negative",
+                "type": "CONDITIONING",
+                "links": [
+                  1306,
+                  1308
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "Pixal3DMultiViewConditioning"
+            },
+            "widgets_values": [
+              20
+            ],
+            "widgets_values_named": {
+              "fov": 20
+            }
+          },
+          {
+            "id": 348,
+            "type": "RemoveBackground",
+            "pos": [
+              -2600,
+              800
+            ],
+            "size": [
+              230,
+              80
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 20,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "bg_removal_model",
+                "type": "BACKGROUND_REMOVAL",
+                "link": 1372
+              },
+              {
+                "name": "image",
+                "type": "IMAGE",
+                "link": 1391
+              }
+            ],
+            "outputs": [
+              {
+                "name": "mask",
+                "type": "MASK",
+                "links": [
+                  1370
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "RemoveBackground",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            }
+          },
+          {
+            "id": 349,
+            "type": "ImageCropToMask",
+            "pos": [
+              -2330,
+              800
+            ],
+            "size": [
+              290,
+              230
+            ],
+            "flags": {},
+            "order": 25,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "images",
+                "type": "IMAGE",
+                "link": 1392
+              },
+              {
+                "name": "masks",
+                "type": "MASK",
+                "link": 1370
+              }
+            ],
+            "outputs": [
+              {
+                "name": "images",
+                "type": "IMAGE",
+                "links": [
+                  1444
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ImageCropToMask",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              1024,
+              1024,
+              1.1,
+              0,
+              "#000000"
+            ],
+            "widgets_values_named": {
+              "width": 1024,
+              "height": 1024,
+              "pad_factor": 1.1,
+              "grow_mask": 0,
+              "background": "#000000"
+            }
+          },
+          {
+            "id": 350,
+            "type": "ImageCropToMask",
+            "pos": [
+              -2330,
+              1240
+            ],
+            "size": [
+              290,
+              230
+            ],
+            "flags": {},
+            "order": 26,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "images",
+                "type": "IMAGE",
+                "link": 1398
+              },
+              {
+                "name": "masks",
+                "type": "MASK",
+                "link": 1374
+              }
+            ],
+            "outputs": [
+              {
+                "name": "images",
+                "type": "IMAGE",
+                "links": [
+                  1445
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ImageCropToMask",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              1024,
+              1024,
+              1.1,
+              0,
+              "#000000"
+            ],
+            "widgets_values_named": {
+              "width": 1024,
+              "height": 1024,
+              "pad_factor": 1.1,
+              "grow_mask": 0,
+              "background": "#000000"
+            }
+          },
+          {
+            "id": 351,
+            "type": "RemoveBackground",
+            "pos": [
+              -2600,
+              1240
+            ],
+            "size": [
+              230,
+              80
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 21,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "bg_removal_model",
+                "type": "BACKGROUND_REMOVAL",
+                "link": 1376
+              },
+              {
+                "name": "image",
+                "type": "IMAGE",
+                "link": 1396
+              }
+            ],
+            "outputs": [
+              {
+                "name": "mask",
+                "type": "MASK",
+                "links": [
+                  1374
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "RemoveBackground",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            }
+          },
+          {
+            "id": 376,
+            "type": "MarkdownNote",
+            "pos": [
+              -4340,
+              1040
+            ],
+            "size": [
+              740,
+              880
+            ],
+            "flags": {},
+            "order": 10,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [],
+            "properties": {},
+            "widgets_values": [
+              "## Input Asset\n\n- [character_turnaround_4view_sheet.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/character_turnaround_4view_sheet.png)\n\n## Model Links\n\n- [Hugging Face:Comfy-Org/Pixal3D](https://huggingface.co/Comfy-Org/Pixal3D)\n- [ModelScope:Comfy-Org/Pixal3D](https://modelscope.cn/models/Comfy-Org/Pixal3D)\n- [Hugging Face:Comfy-Org/BiRefNet](https://huggingface.co/Comfy-Org/BiRefNet)\n- [ModelScope:Comfy-Org/BiRefNet](https://modelscope.cn/models/Comfy-Org/BiRefNet)\n\n**vae**\n\n- [trellis_2_texture_vae_bf16.safetensors](https://huggingface.co/Comfy-Org/Pixal3D/resolve/main/vae/trellis_2_texture_vae_bf16.safetensors) (904.5 MB)\n- [trellis_2_shape_vae_bf16.safetensors](https://huggingface.co/Comfy-Org/Pixal3D/resolve/main/vae/trellis_2_shape_vae_bf16.safetensors) (1.02 GB)\n\n**clip_vision**\n\n- [dino_v3_L_naf_fp32.safetensors](https://huggingface.co/Comfy-Org/Pixal3D/resolve/main/clip_vision/dino_v3_L_naf_fp32.safetensors) (1.13 GB)\n\n**background_removal**\n\n- [birefnet.safetensors](https://huggingface.co/Comfy-Org/BiRefNet/resolve/main/background_removal/birefnet.safetensors) (423.9 MB)\n\n**diffusion_models**\n\n- [pixal3d_multiview_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Pixal3D/resolve/main/diffusion_models/pixal3d_multiview_int8_convrot.safetensors) (5.2 GB)\n\n\n## Model Storage Location\n\n```\n📂 ComfyUI/\n├── 📂 models/\n│   ├── 📂 vae/\n│   │   ├── trellis_2_texture_vae_bf16.safetensors\n│   │   └── trellis_2_shape_vae_bf16.safetensors\n│   ├── 📂 clip_vision/\n│   │   └── dino_v3_L_naf_fp32.safetensors\n│   ├── 📂 background_removal/\n│   │   └── birefnet.safetensors\n│   └── 📂 diffusion_models/\n│       └── pixal3d_multiview_int8_convrot.safetensors\n```\n\n## Report Issue\n\nNote: Please update ComfyUI first ([guide](https://docs.comfy.org/installation/update_comfyui)) and prepare required models. Desktop/Cloud updates follow stable releases, so some nightly-supported models may not be available yet.\n\n- Cannot run / runtime errors: [ComfyUI/issues](https://github.com/comfyanonymous/ComfyUI/issues)\n- UI / frontend issues: [ComfyUI_frontend/issues](https://github.com/Comfy-Org/ComfyUI_frontend/issues)\n- Workflow issues: [workflow_templates/issues](https://github.com/Comfy-Org/workflow_templates/issues)\n"
+            ],
+            "widgets_values_named": {
+              "text": "## Input Asset\n\n- [character_turnaround_4view_sheet.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/character_turnaround_4view_sheet.png)\n\n## Model Links\n\n- [Hugging Face:Comfy-Org/Pixal3D](https://huggingface.co/Comfy-Org/Pixal3D)\n- [ModelScope:Comfy-Org/Pixal3D](https://modelscope.cn/models/Comfy-Org/Pixal3D)\n- [Hugging Face:Comfy-Org/BiRefNet](https://huggingface.co/Comfy-Org/BiRefNet)\n- [ModelScope:Comfy-Org/BiRefNet](https://modelscope.cn/models/Comfy-Org/BiRefNet)\n\n**vae**\n\n- [trellis_2_texture_vae_bf16.safetensors](https://huggingface.co/Comfy-Org/Pixal3D/resolve/main/vae/trellis_2_texture_vae_bf16.safetensors) (904.5 MB)\n- [trellis_2_shape_vae_bf16.safetensors](https://huggingface.co/Comfy-Org/Pixal3D/resolve/main/vae/trellis_2_shape_vae_bf16.safetensors) (1.02 GB)\n\n**clip_vision**\n\n- [dino_v3_L_naf_fp32.safetensors](https://huggingface.co/Comfy-Org/Pixal3D/resolve/main/clip_vision/dino_v3_L_naf_fp32.safetensors) (1.13 GB)\n\n**background_removal**\n\n- [birefnet.safetensors](https://huggingface.co/Comfy-Org/BiRefNet/resolve/main/background_removal/birefnet.safetensors) (423.9 MB)\n\n**diffusion_models**\n\n- [pixal3d_multiview_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Pixal3D/resolve/main/diffusion_models/pixal3d_multiview_int8_convrot.safetensors) (5.2 GB)\n\n\n## Model Storage Location\n\n```\n📂 ComfyUI/\n├── 📂 models/\n│   ├── 📂 vae/\n│   │   ├── trellis_2_texture_vae_bf16.safetensors\n│   │   └── trellis_2_shape_vae_bf16.safetensors\n│   ├── 📂 clip_vision/\n│   │   └── dino_v3_L_naf_fp32.safetensors\n│   ├── 📂 background_removal/\n│   │   └── birefnet.safetensors\n│   └── 📂 diffusion_models/\n│       └── pixal3d_multiview_int8_convrot.safetensors\n```\n\n## Report Issue\n\nNote: Please update ComfyUI first ([guide](https://docs.comfy.org/installation/update_comfyui)) and prepare required models. Desktop/Cloud updates follow stable releases, so some nightly-supported models may not be available yet.\n\n- Cannot run / runtime errors: [ComfyUI/issues](https://github.com/comfyanonymous/ComfyUI/issues)\n- UI / frontend issues: [ComfyUI_frontend/issues](https://github.com/Comfy-Org/ComfyUI_frontend/issues)\n- Workflow issues: [workflow_templates/issues](https://github.com/Comfy-Org/workflow_templates/issues)\n"
+            },
+            "color": "#222",
+            "bgcolor": "#000"
+          },
+          {
+            "id": 352,
+            "type": "ImageCropToMask",
+            "pos": [
+              -2340,
+              1680
+            ],
+            "size": [
+              290,
+              230
+            ],
+            "flags": {},
+            "order": 27,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "images",
+                "type": "IMAGE",
+                "link": 1402
+              },
+              {
+                "name": "masks",
+                "type": "MASK",
+                "link": 1378
+              }
+            ],
+            "outputs": [
+              {
+                "name": "images",
+                "type": "IMAGE",
+                "links": [
+                  1446
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ImageCropToMask",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            },
+            "widgets_values": [
+              1024,
+              1024,
+              1.1,
+              0,
+              "#000000"
+            ],
+            "widgets_values_named": {
+              "width": 1024,
+              "height": 1024,
+              "pad_factor": 1.1,
+              "grow_mask": 0,
+              "background": "#000000"
+            }
+          },
+          {
+            "id": 353,
+            "type": "RemoveBackground",
+            "pos": [
+              -2600,
+              1680
+            ],
+            "size": [
+              230,
+              80
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 22,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "bg_removal_model",
+                "type": "BACKGROUND_REMOVAL",
+                "link": 1384
+              },
+              {
+                "name": "image",
+                "type": "IMAGE",
+                "link": 1400
+              }
+            ],
+            "outputs": [
+              {
+                "name": "mask",
+                "type": "MASK",
+                "links": [
+                  1378
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "RemoveBackground",
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0"
+            }
+          },
+          {
+            "id": 377,
+            "type": "ComfySwitchNode",
+            "title": "Use Front",
+            "pos": [
+              -1940,
+              365
+            ],
+            "size": [
+              300,
+              110
+            ],
+            "order": 53,
+            "mode": 0,
+            "flags": {},
+            "inputs": [
+              {
+                "name": "on_false",
+                "type": "IMAGE",
+                "shape": 7,
+                "link": null
+              },
+              {
+                "name": "on_true",
+                "type": "IMAGE",
+                "shape": 7,
+                "link": 1443
+              }
+            ],
+            "outputs": [
+              {
+                "name": "output",
+                "type": "IMAGE",
+                "links": [
+                  1389
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ComfySwitchNode"
+            },
+            "widgets_values": [
+              true
+            ]
+          },
+          {
+            "id": 378,
+            "type": "ComfySwitchNode",
+            "title": "Use Left",
+            "pos": [
+              -1940,
+              805
+            ],
+            "size": [
+              300,
+              110
+            ],
+            "order": 54,
+            "mode": 0,
+            "flags": {},
+            "inputs": [
+              {
+                "name": "on_false",
+                "type": "IMAGE",
+                "shape": 7,
+                "link": null
+              },
+              {
+                "name": "on_true",
+                "type": "IMAGE",
+                "shape": 7,
+                "link": 1444
+              }
+            ],
+            "outputs": [
+              {
+                "name": "output",
+                "type": "IMAGE",
+                "links": [
+                  1435
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ComfySwitchNode"
+            },
+            "widgets_values": [
+              true
+            ]
+          },
+          {
+            "id": 379,
+            "type": "ComfySwitchNode",
+            "title": "Use Back",
+            "pos": [
+              -1940,
+              1245
+            ],
+            "size": [
+              300,
+              110
+            ],
+            "order": 55,
+            "mode": 0,
+            "flags": {},
+            "inputs": [
+              {
+                "name": "on_false",
+                "type": "IMAGE",
+                "shape": 7,
+                "link": null
+              },
+              {
+                "name": "on_true",
+                "type": "IMAGE",
+                "shape": 7,
+                "link": 1445
+              }
+            ],
+            "outputs": [
+              {
+                "name": "output",
+                "type": "IMAGE",
+                "links": [
+                  1399
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ComfySwitchNode"
+            },
+            "widgets_values": [
+              true
+            ]
+          },
+          {
+            "id": 380,
+            "type": "ComfySwitchNode",
+            "title": "Use Right",
+            "pos": [
+              -1940,
+              1685
+            ],
+            "size": [
+              300,
+              110
+            ],
+            "order": 56,
+            "mode": 0,
+            "flags": {},
+            "inputs": [
+              {
+                "name": "on_false",
+                "type": "IMAGE",
+                "shape": 7,
+                "link": null
+              },
+              {
+                "name": "on_true",
+                "type": "IMAGE",
+                "shape": 7,
+                "link": 1446
+              }
+            ],
+            "outputs": [
+              {
+                "name": "output",
+                "type": "IMAGE",
+                "links": [
+                  1436
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ComfySwitchNode"
+            },
+            "widgets_values": [
+              false
+            ]
+          },
+          {
+            "id": 381,
+            "type": "Note",
+            "title": "Pixal3D: 1 to 4 views",
+            "pos": [
+              -2840,
+              100
+            ],
+            "size": [
+              560,
+              165
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [],
+            "properties": {},
+            "widgets_values": [
+              "Enable any 1 to 4 views with the Use Front / Left / Back / Right switches. Disabled views are skipped. Load a photo before enabling Right. To use only one photo, keep its switch on and turn the other three off."
+            ]
+          },
+          {
+            "id": 382,
+            "type": "GetImageSize",
+            "title": "Original width / height",
+            "pos": [
+              -3610,
+              360
+            ],
+            "size": [
+              210,
+              92
+            ],
+            "flags": {},
+            "mode": 0,
+            "order": 58,
+            "inputs": [
+              {
+                "name": "image",
+                "type": "IMAGE",
+                "link": 1447
+              }
+            ],
+            "outputs": [
+              {
+                "name": "width",
+                "type": "INT",
+                "links": [
+                  1449
+                ]
+              },
+              {
+                "name": "height",
+                "type": "INT",
+                "links": [
+                  1450
+                ]
+              },
+              {
+                "name": "batch_size",
+                "type": "INT",
+                "links": null
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "GetImageSize"
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 383,
+            "type": "ComfyMathExpression",
+            "title": "Long edge: 30%, 1024–2000 px",
+            "pos": [
+              -3375,
+              460
+            ],
+            "size": [
+              265,
+              143
+            ],
+            "flags": {},
+            "mode": 0,
+            "order": 59,
+            "inputs": [
+              {
+                "name": "values.a",
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 1449,
+                "label": "a"
+              },
+              {
+                "name": "values.b",
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 1450,
+                "label": "b"
+              },
+              {
+                "name": "values.c",
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": null,
+                "shape": 7
+              }
+            ],
+            "outputs": [
+              {
+                "name": "FLOAT",
+                "type": "FLOAT",
+                "links": null
+              },
+              {
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  1451
+                ]
+              },
+              {
+                "name": "BOOL",
+                "type": "BOOLEAN",
+                "links": null
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ComfyMathExpression"
+            },
+            "widgets_values": [
+              "min(2000, max(1024, round(max(a, b) * 0.3)))"
+            ],
+            "widgets_values_named": {
+              "expression": "min(2000, max(1024, round(max(a, b) * 0.3)))"
+            }
+          },
+          {
+            "id": 384,
+            "type": "ImageScaleToMaxDimension",
+            "title": "Resize proportionally",
+            "pos": [
+              -3100,
+              360
+            ],
+            "size": [
+              250,
+              105
+            ],
+            "flags": {},
+            "mode": 0,
+            "order": 60,
+            "inputs": [
+              {
+                "name": "image",
+                "type": "IMAGE",
+                "link": 1448
+              },
+              {
+                "name": "largest_size",
+                "type": "INT",
+                "link": 1451,
+                "widget": {
+                  "name": "largest_size"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  1385,
+                  1387
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ImageScaleToMaxDimension"
+            },
+            "widgets_values": [
+              "area",
+              1024
+            ]
+          },
+          {
+            "id": 385,
+            "type": "GetImageSize",
+            "title": "Original width / height",
+            "pos": [
+              -3640,
+              800
+            ],
+            "size": [
+              210,
+              92
+            ],
+            "flags": {},
+            "mode": 0,
+            "order": 61,
+            "inputs": [
+              {
+                "name": "image",
+                "type": "IMAGE",
+                "link": 1452
+              }
+            ],
+            "outputs": [
+              {
+                "name": "width",
+                "type": "INT",
+                "links": [
+                  1454
+                ]
+              },
+              {
+                "name": "height",
+                "type": "INT",
+                "links": [
+                  1455
+                ]
+              },
+              {
+                "name": "batch_size",
+                "type": "INT",
+                "links": null
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "GetImageSize"
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 386,
+            "type": "ComfyMathExpression",
+            "title": "Long edge: 30%, 1024–2000 px",
+            "pos": [
+              -3405,
+              900
+            ],
+            "size": [
+              265,
+              143
+            ],
+            "flags": {},
+            "mode": 0,
+            "order": 62,
+            "inputs": [
+              {
+                "name": "values.a",
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 1454,
+                "label": "a"
+              },
+              {
+                "name": "values.b",
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 1455,
+                "label": "b"
+              },
+              {
+                "name": "values.c",
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": null,
+                "shape": 7
+              }
+            ],
+            "outputs": [
+              {
+                "name": "FLOAT",
+                "type": "FLOAT",
+                "links": null
+              },
+              {
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  1456
+                ]
+              },
+              {
+                "name": "BOOL",
+                "type": "BOOLEAN",
+                "links": null
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ComfyMathExpression"
+            },
+            "widgets_values": [
+              "min(2000, max(1024, round(max(a, b) * 0.3)))"
+            ],
+            "widgets_values_named": {
+              "expression": "min(2000, max(1024, round(max(a, b) * 0.3)))"
+            }
+          },
+          {
+            "id": 387,
+            "type": "ImageScaleToMaxDimension",
+            "title": "Resize proportionally",
+            "pos": [
+              -3130,
+              800
+            ],
+            "size": [
+              250,
+              105
+            ],
+            "flags": {},
+            "mode": 0,
+            "order": 63,
+            "inputs": [
+              {
+                "name": "image",
+                "type": "IMAGE",
+                "link": 1453
+              },
+              {
+                "name": "largest_size",
+                "type": "INT",
+                "link": 1456,
+                "widget": {
+                  "name": "largest_size"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  1391,
+                  1392
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ImageScaleToMaxDimension"
+            },
+            "widgets_values": [
+              "area",
+              1024
+            ]
+          },
+          {
+            "id": 388,
+            "type": "GetImageSize",
+            "title": "Original width / height",
+            "pos": [
+              -3640,
+              1240
+            ],
+            "size": [
+              210,
+              92
+            ],
+            "flags": {},
+            "mode": 0,
+            "order": 64,
+            "inputs": [
+              {
+                "name": "image",
+                "type": "IMAGE",
+                "link": 1457
+              }
+            ],
+            "outputs": [
+              {
+                "name": "width",
+                "type": "INT",
+                "links": [
+                  1459
+                ]
+              },
+              {
+                "name": "height",
+                "type": "INT",
+                "links": [
+                  1460
+                ]
+              },
+              {
+                "name": "batch_size",
+                "type": "INT",
+                "links": null
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "GetImageSize"
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 389,
+            "type": "ComfyMathExpression",
+            "title": "Long edge: 30%, 1024–2000 px",
+            "pos": [
+              -3405,
+              1340
+            ],
+            "size": [
+              265,
+              143
+            ],
+            "flags": {},
+            "mode": 0,
+            "order": 65,
+            "inputs": [
+              {
+                "name": "values.a",
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 1459,
+                "label": "a"
+              },
+              {
+                "name": "values.b",
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 1460,
+                "label": "b"
+              },
+              {
+                "name": "values.c",
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": null,
+                "shape": 7
+              }
+            ],
+            "outputs": [
+              {
+                "name": "FLOAT",
+                "type": "FLOAT",
+                "links": null
+              },
+              {
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  1461
+                ]
+              },
+              {
+                "name": "BOOL",
+                "type": "BOOLEAN",
+                "links": null
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ComfyMathExpression"
+            },
+            "widgets_values": [
+              "min(2000, max(1024, round(max(a, b) * 0.3)))"
+            ],
+            "widgets_values_named": {
+              "expression": "min(2000, max(1024, round(max(a, b) * 0.3)))"
+            }
+          },
+          {
+            "id": 390,
+            "type": "ImageScaleToMaxDimension",
+            "title": "Resize proportionally",
+            "pos": [
+              -3130,
+              1240
+            ],
+            "size": [
+              250,
+              105
+            ],
+            "flags": {},
+            "mode": 0,
+            "order": 66,
+            "inputs": [
+              {
+                "name": "image",
+                "type": "IMAGE",
+                "link": 1458
+              },
+              {
+                "name": "largest_size",
+                "type": "INT",
+                "link": 1461,
+                "widget": {
+                  "name": "largest_size"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  1396,
+                  1398
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ImageScaleToMaxDimension"
+            },
+            "widgets_values": [
+              "area",
+              1024
+            ]
+          },
+          {
+            "id": 391,
+            "type": "GetImageSize",
+            "title": "Original width / height",
+            "pos": [
+              -3640,
+              1680
+            ],
+            "size": [
+              210,
+              92
+            ],
+            "flags": {},
+            "mode": 0,
+            "order": 67,
+            "inputs": [
+              {
+                "name": "image",
+                "type": "IMAGE",
+                "link": 1462
+              }
+            ],
+            "outputs": [
+              {
+                "name": "width",
+                "type": "INT",
+                "links": [
+                  1464
+                ]
+              },
+              {
+                "name": "height",
+                "type": "INT",
+                "links": [
+                  1465
+                ]
+              },
+              {
+                "name": "batch_size",
+                "type": "INT",
+                "links": null
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "GetImageSize"
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 392,
+            "type": "ComfyMathExpression",
+            "title": "Long edge: 30%, 1024–2000 px",
+            "pos": [
+              -3405,
+              1780
+            ],
+            "size": [
+              265,
+              143
+            ],
+            "flags": {},
+            "mode": 0,
+            "order": 68,
+            "inputs": [
+              {
+                "name": "values.a",
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 1464,
+                "label": "a"
+              },
+              {
+                "name": "values.b",
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 1465,
+                "label": "b"
+              },
+              {
+                "name": "values.c",
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": null,
+                "shape": 7
+              }
+            ],
+            "outputs": [
+              {
+                "name": "FLOAT",
+                "type": "FLOAT",
+                "links": null
+              },
+              {
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  1466
+                ]
+              },
+              {
+                "name": "BOOL",
+                "type": "BOOLEAN",
+                "links": null
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ComfyMathExpression"
+            },
+            "widgets_values": [
+              "min(2000, max(1024, round(max(a, b) * 0.3)))"
+            ],
+            "widgets_values_named": {
+              "expression": "min(2000, max(1024, round(max(a, b) * 0.3)))"
+            }
+          },
+          {
+            "id": 393,
+            "type": "ImageScaleToMaxDimension",
+            "title": "Resize proportionally",
+            "pos": [
+              -3130,
+              1680
+            ],
+            "size": [
+              250,
+              105
+            ],
+            "flags": {},
+            "mode": 0,
+            "order": 69,
+            "inputs": [
+              {
+                "name": "image",
+                "type": "IMAGE",
+                "link": 1463
+              },
+              {
+                "name": "largest_size",
+                "type": "INT",
+                "link": 1466,
+                "widget": {
+                  "name": "largest_size"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  1400,
+                  1402
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "ImageScaleToMaxDimension"
+            },
+            "widgets_values": [
+              "area",
+              1024
+            ]
+          }
+        ],
+        "groups": [
+          {
+            "id": 1,
+            "title": "Sparse Structure Generation",
+            "bounding": [
+              -880,
+              580,
+              2360,
+              640
+            ],
+            "color": "#8A8",
+            "flags": {}
+          },
+          {
+            "id": 2,
+            "title": "Shape Generation",
+            "bounding": [
+              -880,
+              1250,
+              1450,
+              560
+            ],
+            "color": "#88A",
+            "flags": {}
+          },
+          {
+            "id": 3,
+            "title": "Texture Generation",
+            "bounding": [
+              600,
+              1250,
+              880,
+              560
+            ],
+            "color": "#b58b2a",
+            "flags": {}
+          },
+          {
+            "id": 6,
+            "title": "Mesh Post-Processing",
+            "bounding": [
+              1510,
+              200,
+              1500,
+              760
+            ],
+            "color": "#A88",
+            "flags": {}
+          },
+          {
+            "id": 7,
+            "title": "Texture baking",
+            "bounding": [
+              1510,
+              990,
+              2430,
+              1346
+            ],
+            "flags": {}
+          },
+          {
+            "id": 8,
+            "title": "Vertex color preview",
+            "bounding": [
+              3060,
+              200,
+              890,
+              760
+            ],
+            "color": "#a1309b",
+            "flags": {}
+          },
+          {
+            "id": 16,
+            "title": "Conditioning",
+            "bounding": [
+              -1630,
+              1250,
+              720,
+              290
+            ],
+            "color": "#b58b2a",
+            "flags": {}
+          },
+          {
+            "id": 19,
+            "title": "Preprocess Multiview Images",
+            "bounding": [
+              -2870,
+              290,
+              1160,
+              1780
+            ],
+            "color": "#88A",
+            "flags": {}
+          },
+          {
+            "id": 21,
+            "title": "Models",
+            "bounding": [
+              -1620,
+              580,
+              710,
+              640
+            ],
+            "color": "#3f789e",
+            "flags": {}
+          }
+        ],
+        "links": [
+          {
+            "id": 509,
+            "origin_id": 87,
+            "origin_slot": 0,
+            "target_id": 3,
+            "target_slot": 3,
+            "type": "LATENT"
+          },
+          {
+            "id": 539,
+            "origin_id": 91,
+            "origin_slot": 0,
+            "target_id": 18,
+            "target_slot": 1,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 540,
+            "origin_id": 91,
+            "origin_slot": 1,
+            "target_id": 18,
+            "target_slot": 2,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 541,
+            "origin_id": 91,
+            "origin_slot": 2,
+            "target_id": 18,
+            "target_slot": 3,
+            "type": "LATENT"
+          },
+          {
+            "id": 551,
+            "origin_id": 23,
+            "origin_slot": 0,
+            "target_id": 92,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 556,
+            "origin_id": 12,
+            "origin_slot": 0,
+            "target_id": 93,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 558,
+            "origin_id": 92,
+            "origin_slot": 1,
+            "target_id": 93,
+            "target_slot": 2,
+            "type": "SHAPE_SUBDIVIDES"
+          },
+          {
+            "id": 564,
+            "origin_id": 91,
+            "origin_slot": 0,
+            "target_id": 94,
+            "target_slot": 0,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 565,
+            "origin_id": 91,
+            "origin_slot": 1,
+            "target_id": 94,
+            "target_slot": 1,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 566,
+            "origin_id": 18,
+            "origin_slot": 0,
+            "target_id": 94,
+            "target_slot": 2,
+            "type": "LATENT"
+          },
+          {
+            "id": 567,
+            "origin_id": 94,
+            "origin_slot": 0,
+            "target_id": 23,
+            "target_slot": 1,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 568,
+            "origin_id": 94,
+            "origin_slot": 1,
+            "target_id": 23,
+            "target_slot": 2,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 569,
+            "origin_id": 94,
+            "origin_slot": 2,
+            "target_id": 23,
+            "target_slot": 3,
+            "type": "LATENT"
+          },
+          {
+            "id": 582,
+            "origin_id": 94,
+            "origin_slot": 0,
+            "target_id": 98,
+            "target_slot": 0,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 583,
+            "origin_id": 94,
+            "origin_slot": 1,
+            "target_id": 98,
+            "target_slot": 1,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 584,
+            "origin_id": 23,
+            "origin_slot": 0,
+            "target_id": 98,
+            "target_slot": 2,
+            "type": "LATENT"
+          },
+          {
+            "id": 585,
+            "origin_id": 98,
+            "origin_slot": 0,
+            "target_id": 12,
+            "target_slot": 1,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 586,
+            "origin_id": 98,
+            "origin_slot": 1,
+            "target_id": 12,
+            "target_slot": 2,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 587,
+            "origin_id": 98,
+            "origin_slot": 2,
+            "target_id": 12,
+            "target_slot": 3,
+            "type": "LATENT"
+          },
+          {
+            "id": 632,
+            "origin_id": -10,
+            "origin_slot": 5,
+            "target_id": 93,
+            "target_slot": 1,
+            "type": "VAE"
+          },
+          {
+            "id": 633,
+            "origin_id": 3,
+            "origin_slot": 0,
+            "target_id": 119,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 635,
+            "origin_id": 119,
+            "origin_slot": 0,
+            "target_id": 4,
+            "target_slot": 0,
+            "type": "VOXEL"
+          },
+          {
+            "id": 636,
+            "origin_id": 119,
+            "origin_slot": 0,
+            "target_id": 91,
+            "target_slot": 2,
+            "type": "VOXEL"
+          },
+          {
+            "id": 725,
+            "origin_id": 93,
+            "origin_slot": 0,
+            "target_id": 147,
+            "target_slot": 1,
+            "type": "VOXEL"
+          },
+          {
+            "id": 887,
+            "origin_id": 193,
+            "origin_slot": 0,
+            "target_id": 192,
+            "target_slot": 0,
+            "type": "BACKGROUND_REMOVAL"
+          },
+          {
+            "id": 900,
+            "origin_id": 196,
+            "origin_slot": 0,
+            "target_id": 147,
+            "target_slot": 0,
+            "type": "MESH"
+          },
+          {
+            "id": 904,
+            "origin_id": 199,
+            "origin_slot": 0,
+            "target_id": 125,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 906,
+            "origin_id": 92,
+            "origin_slot": 0,
+            "target_id": 202,
+            "target_slot": 0,
+            "type": "MESH"
+          },
+          {
+            "id": 935,
+            "origin_id": 196,
+            "origin_slot": 0,
+            "target_id": 210,
+            "target_slot": 0,
+            "type": "MESH"
+          },
+          {
+            "id": 962,
+            "origin_id": 108,
+            "origin_slot": 0,
+            "target_id": 3,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 966,
+            "origin_id": 126,
+            "origin_slot": 0,
+            "target_id": 18,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 976,
+            "origin_id": 125,
+            "origin_slot": 0,
+            "target_id": 108,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 1060,
+            "origin_id": 186,
+            "origin_slot": 0,
+            "target_id": 238,
+            "target_slot": 0,
+            "type": "MESH"
+          },
+          {
+            "id": 1061,
+            "origin_id": 238,
+            "origin_slot": 0,
+            "target_id": 196,
+            "target_slot": 0,
+            "type": "MESH"
+          },
+          {
+            "id": 1066,
+            "origin_id": 196,
+            "origin_slot": 0,
+            "target_id": 224,
+            "target_slot": 0,
+            "type": "MESH"
+          },
+          {
+            "id": 1069,
+            "origin_id": 196,
+            "origin_slot": 0,
+            "target_id": 233,
+            "target_slot": 0,
+            "type": "MESH"
+          },
+          {
+            "id": 1096,
+            "origin_id": 4,
+            "origin_slot": 0,
+            "target_id": 247,
+            "target_slot": 0,
+            "type": "MESH"
+          },
+          {
+            "id": 1108,
+            "origin_id": 126,
+            "origin_slot": 0,
+            "target_id": 23,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 1110,
+            "origin_id": 93,
+            "origin_slot": 0,
+            "target_id": 252,
+            "target_slot": 1,
+            "type": "VOXEL"
+          },
+          {
+            "id": 1130,
+            "origin_id": 210,
+            "origin_slot": 0,
+            "target_id": 260,
+            "target_slot": 0,
+            "type": "MESH"
+          },
+          {
+            "id": 1164,
+            "origin_id": 279,
+            "origin_slot": 0,
+            "target_id": 126,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 1167,
+            "origin_id": 92,
+            "origin_slot": 0,
+            "target_id": 147,
+            "target_slot": 2,
+            "type": "MESH"
+          },
+          {
+            "id": 1174,
+            "origin_id": 252,
+            "origin_slot": 0,
+            "target_id": 282,
+            "target_slot": 0,
+            "type": "MESH"
+          },
+          {
+            "id": 1176,
+            "origin_id": 260,
+            "origin_slot": 0,
+            "target_id": 285,
+            "target_slot": 0,
+            "type": "MESH"
+          },
+          {
+            "id": 1186,
+            "origin_id": 288,
+            "origin_slot": 0,
+            "target_id": 147,
+            "target_slot": 3,
+            "type": "INT"
+          },
+          {
+            "id": 1199,
+            "origin_id": 238,
+            "origin_slot": 0,
+            "target_id": 252,
+            "target_slot": 0,
+            "type": "MESH"
+          },
+          {
+            "id": 1253,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 119,
+            "target_slot": 1,
+            "type": "VAE"
+          },
+          {
+            "id": 1265,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 94,
+            "target_slot": 3,
+            "type": "VAE"
+          },
+          {
+            "id": 1266,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 92,
+            "target_slot": 1,
+            "type": "VAE"
+          },
+          {
+            "id": 1268,
+            "origin_id": 233,
+            "origin_slot": 0,
+            "target_id": 210,
+            "target_slot": 4,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1269,
+            "origin_id": 224,
+            "origin_slot": 0,
+            "target_id": 210,
+            "target_slot": 5,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1270,
+            "origin_id": 147,
+            "origin_slot": 0,
+            "target_id": 210,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1271,
+            "origin_id": 147,
+            "origin_slot": 1,
+            "target_id": 210,
+            "target_slot": 2,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1272,
+            "origin_id": 147,
+            "origin_slot": 2,
+            "target_id": 210,
+            "target_slot": 3,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1273,
+            "origin_id": 241,
+            "origin_slot": 0,
+            "target_id": 233,
+            "target_slot": 1,
+            "type": "MESH"
+          },
+          {
+            "id": 1274,
+            "origin_id": 241,
+            "origin_slot": 0,
+            "target_id": 224,
+            "target_slot": 1,
+            "type": "MESH"
+          },
+          {
+            "id": 1301,
+            "origin_id": 319,
+            "origin_slot": 0,
+            "target_id": 199,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 1302,
+            "origin_id": 319,
+            "origin_slot": 0,
+            "target_id": 279,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 1303,
+            "origin_id": 319,
+            "origin_slot": 0,
+            "target_id": 12,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 1304,
+            "origin_id": 15,
+            "origin_slot": 0,
+            "target_id": 324,
+            "target_slot": 0,
+            "type": "CLIP_VISION"
+          },
+          {
+            "id": 1305,
+            "origin_id": 324,
+            "origin_slot": 0,
+            "target_id": 3,
+            "target_slot": 1,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 1306,
+            "origin_id": 324,
+            "origin_slot": 1,
+            "target_id": 3,
+            "target_slot": 2,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 1307,
+            "origin_id": 324,
+            "origin_slot": 0,
+            "target_id": 91,
+            "target_slot": 0,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 1308,
+            "origin_id": 324,
+            "origin_slot": 1,
+            "target_id": 91,
+            "target_slot": 1,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 1369,
+            "origin_id": 192,
+            "origin_slot": 0,
+            "target_id": 312,
+            "target_slot": 1,
+            "type": "MASK"
+          },
+          {
+            "id": 1370,
+            "origin_id": 348,
+            "origin_slot": 0,
+            "target_id": 349,
+            "target_slot": 1,
+            "type": "MASK"
+          },
+          {
+            "id": 1372,
+            "origin_id": 193,
+            "origin_slot": 0,
+            "target_id": 348,
+            "target_slot": 0,
+            "type": "BACKGROUND_REMOVAL"
+          },
+          {
+            "id": 1374,
+            "origin_id": 351,
+            "origin_slot": 0,
+            "target_id": 350,
+            "target_slot": 1,
+            "type": "MASK"
+          },
+          {
+            "id": 1376,
+            "origin_id": 193,
+            "origin_slot": 0,
+            "target_id": 351,
+            "target_slot": 0,
+            "type": "BACKGROUND_REMOVAL"
+          },
+          {
+            "id": 1385,
+            "origin_id": 384,
+            "origin_slot": 0,
+            "target_id": 192,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1387,
+            "origin_id": 384,
+            "origin_slot": 0,
+            "target_id": 312,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1391,
+            "origin_id": 387,
+            "origin_slot": 0,
+            "target_id": 348,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1392,
+            "origin_id": 387,
+            "origin_slot": 0,
+            "target_id": 349,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1396,
+            "origin_id": 390,
+            "origin_slot": 0,
+            "target_id": 351,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1398,
+            "origin_id": 390,
+            "origin_slot": 0,
+            "target_id": 350,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1442,
+            "origin_id": 285,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "FILE_3D_GLB"
+          },
+          {
+            "id": 1071,
+            "origin_id": 241,
+            "origin_slot": 0,
+            "target_id": 186,
+            "target_slot": 0,
+            "type": "MESH"
+          },
+          {
+            "id": 1185,
+            "origin_id": 288,
+            "origin_slot": 0,
+            "target_id": 196,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 1070,
+            "origin_id": 202,
+            "origin_slot": 0,
+            "target_id": 241,
+            "target_slot": 0,
+            "type": "MESH"
+          },
+          {
+            "id": 1378,
+            "origin_id": 353,
+            "origin_slot": 0,
+            "target_id": 352,
+            "target_slot": 1,
+            "type": "MASK"
+          },
+          {
+            "id": 1384,
+            "origin_id": 193,
+            "origin_slot": 0,
+            "target_id": 353,
+            "target_slot": 0,
+            "type": "BACKGROUND_REMOVAL"
+          },
+          {
+            "id": 1400,
+            "origin_id": 393,
+            "origin_slot": 0,
+            "target_id": 353,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1402,
+            "origin_id": 393,
+            "origin_slot": 0,
+            "target_id": 352,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1389,
+            "origin_id": 377,
+            "origin_slot": 0,
+            "target_id": 324,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1435,
+            "origin_id": 378,
+            "origin_slot": 0,
+            "target_id": 324,
+            "target_slot": 2,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1399,
+            "origin_id": 379,
+            "origin_slot": 0,
+            "target_id": 324,
+            "target_slot": 3,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1436,
+            "origin_id": 380,
+            "origin_slot": 0,
+            "target_id": 324,
+            "target_slot": 4,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1443,
+            "origin_id": 312,
+            "origin_slot": 0,
+            "target_id": 377,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1444,
+            "origin_id": 349,
+            "origin_slot": 0,
+            "target_id": 378,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1445,
+            "origin_id": 350,
+            "origin_slot": 0,
+            "target_id": 379,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1446,
+            "origin_id": 352,
+            "origin_slot": 0,
+            "target_id": 380,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1447,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 382,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1448,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 384,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1449,
+            "origin_id": 382,
+            "origin_slot": 0,
+            "target_id": 383,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 1450,
+            "origin_id": 382,
+            "origin_slot": 1,
+            "target_id": 383,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 1451,
+            "origin_id": 383,
+            "origin_slot": 1,
+            "target_id": 384,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 1452,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 385,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1453,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 387,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1454,
+            "origin_id": 385,
+            "origin_slot": 0,
+            "target_id": 386,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 1455,
+            "origin_id": 385,
+            "origin_slot": 1,
+            "target_id": 386,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 1456,
+            "origin_id": 386,
+            "origin_slot": 1,
+            "target_id": 387,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 1457,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 388,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1458,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 390,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1459,
+            "origin_id": 388,
+            "origin_slot": 0,
+            "target_id": 389,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 1460,
+            "origin_id": 388,
+            "origin_slot": 1,
+            "target_id": 389,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 1461,
+            "origin_id": 389,
+            "origin_slot": 1,
+            "target_id": 390,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 1462,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 391,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1463,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 393,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1464,
+            "origin_id": 391,
+            "origin_slot": 0,
+            "target_id": 392,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 1465,
+            "origin_id": 391,
+            "origin_slot": 1,
+            "target_id": 392,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 1466,
+            "origin_id": 392,
+            "origin_slot": 1,
+            "target_id": 393,
+            "target_slot": 1,
+            "type": "INT"
+          }
+        ],
+        "extra": {
+          "workflowRendererVersion": "LG"
+        }
+      }
+    ]
+  }
+}
